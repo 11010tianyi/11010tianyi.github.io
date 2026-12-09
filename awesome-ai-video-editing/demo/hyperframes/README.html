@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HyperFrames Demo · Awesome AI Video Editing</title>
+  <meta name="description" content="从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <header class="sidebar">
+      <a class="brand" href="../../index.html">Awesome AI Video Editing</a>
+      <p class="tagline">从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱</p>
+      <nav aria-label="目录">
+        <p class="nav-label">项目总览</p>
+        <a href="../../index.html">Awesome AI Video Editing</a>
+        <p class="nav-label">学习文档</p>
+        <a href="../../docs/AI电影短剧制作学习文档.html">AI 电影与短剧制作学习文档（初稿）</a>
+        <p class="nav-label">相关性资源集</p>
+        <a href="../../相关性资源集/AI剪辑提效_全网高相关性项目清单.html">AI 剪辑提效— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/程序化视频生成_全网高相关性项目清单.html">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/AI剪辑提效vs程序化视频生成.html">完整对比分析</a>
+        <p class="nav-label">可运行示例</p>
+        <a href="../remotion/README.html">Remotion 程序化视频 Demo</a>
+        <a href="../remotion/最小知识集学习手册.html">Remotion 程序化视频 — 最小知识集学习手册</a>
+        <a href="README.html" aria-current="page">HyperFrames Demo</a>
+        <a href="最小知识集学习手册.html">HyperFrames 最小知识集学习手册</a>
+      </nav>
+    </header>
+    <div class="sheet">
+      <main id="content">
+        <p class="source">原文 <a href="https://github.com/11010tianyi/awesome-ai-video-editing/blob/main/demo/hyperframes/README.md">demo/hyperframes/README.md</a></p>
+<h1 id="hyperframes-demo">HyperFrames Demo</h1>
+<blockquote>
+<p>基于 HTML + GSAP + Puppeteer 的视频生成方案</p>
+</blockquote>
+<h2 id="快速开始">快速开始</h2>
+<pre><code class="language-bash"># 安装依赖
+npm install
+
+# 预览
+npx hyperframes preview
+
+# 渲染 MP4
+npx hyperframes render
+</code></pre>
+<h2 id="项目结构">项目结构</h2>
+<pre><code>hyperframes/
+├── src/
+│   ├── index.html          # 主合成（动画视频）
+│   ├── assets/
+│   │   └── fonts/          # 字体文件
+│   └── ...
+├── 最小知识集学习手册.md
+├── package.json
+└── README.md
+</code></pre>
+<h2 id="composition-说明">Composition 说明</h2>
+<p><code>src/index.html</code> 是一个数据可视化视频合成，包含：</p>
+<ul>
+<li>标题动画：文字淡入 + 位移</li>
+<li>数据展示：柱状图 + 动画</li>
+<li>结尾：Logo + Slogan</li>
+</ul>
+<h2 id="渲染设置">渲染设置</h2>
+<ul>
+<li><strong>分辨率</strong>: 1920×1080</li>
+<li><strong>帧率</strong>: 30fps</li>
+<li><strong>时长</strong>: 10 秒</li>
+<li><strong>输出</strong>: MP4</li>
+</ul>
+<h2 id="hywen-的-7-步-skill">Hywen 的 7 步 Skill</h2>
+<p>参考 <code>最小知识集学习手册.md</code> 中的 Hywen 7 步 Skill 详解。</p>
+<h2 id="相关链接">相关链接</h2>
+<ul>
+<li><a href="https://hyperframes.com" target="_blank" rel="noopener noreferrer">HyperFrames 官网</a></li>
+<li><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+<li><a href="https://greensock.com/gsap/" target="_blank" rel="noopener noreferrer">GSAP</a></li>
+</ul>
+
+        <footer>
+          <p>本页文字来自仓库 Markdown，由发布流程原样转成网页。<a href="https://github.com/11010tianyi/awesome-ai-video-editing">awesome-ai-video-editing</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remotion 程序化视频 — 最小知识集学习手册 · Awesome AI Video Editing</title>
+  <meta name="description" content="从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <header class="sidebar">
+      <a class="brand" href="../../index.html">Awesome AI Video Editing</a>
+      <p class="tagline">从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱</p>
+      <nav aria-label="目录">
+        <p class="nav-label">项目总览</p>
+        <a href="../../index.html">Awesome AI Video Editing</a>
+        <p class="nav-label">学习文档</p>
+        <a href="../../docs/AI电影短剧制作学习文档.html">AI 电影与短剧制作学习文档（初稿）</a>
+        <p class="nav-label">相关性资源集</p>
+        <a href="../../相关性资源集/AI剪辑提效_全网高相关性项目清单.html">AI 剪辑提效— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/程序化视频生成_全网高相关性项目清单.html">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/AI剪辑提效vs程序化视频生成.html">完整对比分析</a>
+        <p class="nav-label">可运行示例</p>
+        <a href="README.html">Remotion 程序化视频 Demo</a>
+        <a href="最小知识集学习手册.html" aria-current="page">Remotion 程序化视频 — 最小知识集学习手册</a>
+        <a href="../hyperframes/README.html">HyperFrames Demo</a>
+        <a href="../hyperframes/最小知识集学习手册.html">HyperFrames 最小知识集学习手册</a>
+      </nav>
+    </header>
+    <div class="sheet">
+      <main id="content">
+        <p class="source">原文 <a href="https://github.com/11010tianyi/awesome-ai-video-editing/blob/main/demo/remotion/%E6%9C%80%E5%B0%8F%E7%9F%A5%E8%AF%86%E9%9B%86%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C.md">demo/remotion/最小知识集学习手册.md</a></p>
+<h1 id="remotion-程序化视频-最小知识集学习手册">Remotion 程序化视频 — 最小知识集学习手册</h1>
+<blockquote>
+<p>基于「最小知识集学习法」框架，帮助你用最短时间获得「能看懂、能判断、能行动、能继续自学」的 Remotion 能力。</p>
+</blockquote>
+<hr>
+<h2 id="学习目标">学习目标</h2>
+<p><strong>用 React/TypeScript 代码生成参数化短视频，能独立完成一个数据驱动的视频模板。</strong></p>
+<hr>
+<h2 id="学习任务定义">学习任务定义</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">变量</th>
+<th align="left">内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>目标</strong></td>
+<td align="left">能用 Remotion 写出一个可复用的视频模板，用数据驱动内容，导出为 MP4</td>
+</tr>
+<tr>
+<td align="left"><strong>起点</strong></td>
+<td align="left">有基础 React/TypeScript 经验，了解视频剪辑基本概念（时间轴、帧、转场）</td>
+</tr>
+<tr>
+<td align="left"><strong>场景</strong></td>
+<td align="left">技术内容创作者 / 开发者，想做数据可视化视频、产品演示、批量广告</td>
+</tr>
+<tr>
+<td align="left"><strong>时间</strong></td>
+<td align="left">7 天达到可独立出片的水平</td>
+</tr>
+<tr>
+<td align="left"><strong>反馈物</strong></td>
+<td align="left">一个可运行的 Remotion 项目，生成一个 30 秒的数据驱动视频</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="最小知识集">最小知识集</h2>
+<h3 id="概念-1react-组件-视频帧">概念 1：React 组件 = 视频帧</h3>
+<p><strong>大白话</strong>：每一帧画面就是一个 React 组件在某一时刻的渲染结果。你写一个 <code>&lt;MyScene /&gt;</code> 组件，Remotion 会问：「第 0 帧长什么样？第 30 帧呢？第 60 帧呢？」然后把每帧截图拼成视频。</p>
+<p><strong>为什么核心</strong>：这是 Remotion 最根本的心智模型。理解了这个，其他一切都是这个范式的延伸。</p>
+<p><strong>和其他概念的关系</strong>：由它衍生出 <code>useCurrentFrame()</code>（获取当前帧号）和 <code>interpolate()</code>（让属性随帧变化）。</p>
+<p><strong>类比</strong>：想象你在画一本翻页动画书。每一页就是一帧。React 组件就是你画每一页的「规则」——告诉计算机「第 1 页圆在左边，第 2 页圆移到中间，第 3 页圆在右边」。</p>
+<p><strong>小练习</strong>：创建一个组件，让一个红色方块在 30 帧内从屏幕左边移动到右边。运行 <code>npx remotion preview</code> 看效果。</p>
+<hr>
+<h3 id="概念-2composition合成">概念 2：Composition（合成）</h3>
+<p><strong>大白话</strong>：一个 Composition 就是一个「视频片段」的定义——多长、多少帧、什么分辨率、用哪个组件来渲染。</p>
+<p><strong>为什么核心</strong>：没有 Composition，Remotion 不知道你要渲染什么。它是连接 React 组件和最终视频的桥梁。</p>
+<p><strong>和其他概念的关系</strong>：Composition 引用一个 React 组件，设置帧数和 FPS，最终通过 <code>&lt;Series&gt;</code> 或 <code>&lt;Sequence&gt;</code> 组合成完整视频。</p>
+<p><strong>类比</strong>：Composition 就像导演说「这场戏拍 30 秒，30fps，用 1920x1080，主角是这个场景组件」。</p>
+<p><strong>小练习</strong>：在 <code>src/Root.tsx</code> 中注册一个 Composition，设置 duration 为 90 帧（3 秒），播放你的方块移动组件。</p>
+<hr>
+<h3 id="概念-3usecurrentframe">概念 3：useCurrentFrame()</h3>
+<p><strong>大白话</strong>：一个 React Hook，返回「现在正在渲染第几帧」。从 0 开始计数。</p>
+<p><strong>为什么核心</strong>：这是让画面动起来的基础。没有它，你只能渲染静态画面。</p>
+<p><strong>和其他概念的关系</strong>：配合 <code>interpolate()</code> 使用，把帧号映射到具体的属性值（位置、透明度、颜色等）。</p>
+<p><strong>类比</strong>：<code>useCurrentFrame()</code> 就像翻页动画书的页码。你知道现在是第几页，才能决定画什么。</p>
+<p><strong>小练习</strong>：在组件中调用 <code>useCurrentFrame()</code>，把当前帧号显示在屏幕左上角作为调试信息。</p>
+<hr>
+<h3 id="概念-4interpolate">概念 4：interpolate()</h3>
+<p><strong>大白话</strong>：把一个输入范围的值映射到输出范围。最常用的是把「帧号范围」映射到「属性值范围」。</p>
+<p><strong>为什么核心</strong>：这是让属性随时间变化的核心函数。位置、缩放、透明度、颜色——所有动画都靠它。</p>
+<p><strong>和其他概念的关系</strong>：输入通常是 <code>useCurrentFrame()</code> 的值，输出是 CSS 属性值。</p>
+<p><strong>语法</strong>：</p>
+<pre><code class="language-typescript">interpolate(
+  frame,           // 当前帧号
+  [0, 30],         // 输入范围（帧）
+  [0, 500],        // 输出范围（像素）
+  { extrapolateLeft: &#39;clamp&#39;, extrapolateRight: &#39;clamp&#39; }
+)
+</code></pre>
+<p><strong>类比</strong>：interpolate 就像调音台的推子。推子从 0 推到 10（帧范围），音量从静音变成最大（属性范围）。中间任何位置都能精确对应。</p>
+<p><strong>小练习</strong>：用 <code>interpolate</code> 让方块在 0-30 帧从左移到右，30-60 帧从透明变不透明，60-90 帧缩小到 50%。</p>
+<hr>
+<h3 id="概念-5sequence-和-series">概念 5：Sequence 和 Series</h3>
+<p><strong>大白话</strong>：</p>
+<ul>
+<li><code>&lt;Sequence&gt;</code>：从某一帧开始，播放一段子组件，持续指定帧数。</li>
+<li><code>&lt;Series&gt;</code>：多个 Sequence 按顺序串联，前一个结束下一个开始。</li>
+</ul>
+<p><strong>为什么核心</strong>：真实视频由多个场景组成。Sequence/Series 是组织场景的基本方式。</p>
+<p><strong>和其他概念的关系</strong>：它们内部的子组件也可以用 <code>useCurrentFrame()</code> 获取「本段内的相对帧号」。</p>
+<p><strong>类比</strong>：</p>
+<ul>
+<li>Sequence 像磁带上的一个音轨，从某个时间点开始播放。</li>
+<li>Series 像把多个音轨首尾相连串成一张专辑。</li>
+</ul>
+<p><strong>小练习</strong>：用 Series 把三个场景串起来：场景 1 显示标题（0-60 帧），场景 2 显示图表（60-150 帧），场景 3 显示结尾（150-180 帧）。</p>
+<hr>
+<h3 id="概念-6usevideoconfig">概念 6：useVideoConfig()</h3>
+<p><strong>大白话</strong>：返回当前 Composition 的配置信息：帧率（FPS）、宽度、高度、总帧数、持续时长。</p>
+<p><strong>为什么核心</strong>：写可复用模板时，你不能硬编码尺寸和时长，需要从配置中读取。</p>
+<p><strong>和其他概念的关系</strong>：配合 <code>interpolate()</code> 计算百分比位置，配合 CSS 实现响应式布局。</p>
+<p><strong>类比</strong>：就像拿到一张纸的尺寸信息（A4 还是 B5），你才能决定画多大、画在哪。</p>
+<p><strong>小练习</strong>：在组件中调用 <code>useVideoConfig()</code>，把 width/height/FPS 显示在屏幕上。</p>
+<hr>
+<h3 id="概念-7样式与动画css-interpolate">概念 7：样式与动画（CSS + interpolate）</h3>
+<p><strong>大白话</strong>：Remotion 组件用标准 React 内联样式。所有 CSS 属性都可以通过 <code>interpolate()</code> 动态化。</p>
+<p><strong>为什么核心</strong>：最终画面质量取决于你对 CSS 的掌控。Remotion 不提供专门的动画 API，它信任 CSS。</p>
+<p><strong>常用可动画化的属性</strong>：</p>
+<ul>
+<li><code>transform</code>: <code>translateX()</code>, <code>scale()</code>, <code>rotate()</code></li>
+<li><code>opacity</code>: 透明度</li>
+<li><code>color</code>, <code>backgroundColor</code>: 颜色变化</li>
+<li><code>fontSize</code>, <code>width</code>, <code>height</code>: 尺寸变化</li>
+</ul>
+<p><strong>类比</strong>：CSS 就是画家的颜料和画笔。interpolate 决定「什么时候用什么颜色」，CSS 决定「画出来是什么效果」。</p>
+<p><strong>小练习</strong>：用 <code>interpolate</code> 控制 <code>rotate</code> 属性，让一个方块在 90 帧内旋转 360 度。</p>
+<hr>
+<h3 id="概念-8remotion-cli">概念 8：Remotion CLI</h3>
+<p><strong>大白话</strong>：命令行工具，用于预览（<code>preview</code>）、渲染（<code>render</code>）、升级（<code>upgrade</code>）。</p>
+<p><strong>为什么核心</strong>：开发循环完全依赖 CLI。不会用 CLI 寸步难行。</p>
+<p><strong>常用命令</strong>：</p>
+<pre><code class="language-bash">npx remotion preview          # 启动预览，实时看效果
+npx remotion render &lt;comp&gt;    # 渲染为 MP4
+npx remotion upgrade          # 升级 Remotion 版本
+</code></pre>
+<p><strong>类比</strong>：CLI 就像视频编辑软件的「播放」「导出」「更新」按钮，只是用命令行操作。</p>
+<p><strong>小练习</strong>：运行 <code>npx remotion preview</code>，在浏览器中确认你的组件能正常播放。</p>
+<hr>
+<h2 id="非最小知识集边界地图">非最小知识集边界地图</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">知识点</th>
+<th align="left">先掌握到什么程度</th>
+<th align="left">什么时候需要深入</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Remotion Studio</strong></td>
+<td align="left">知道它是可视化编辑器，但不用它开发</td>
+<td align="left">想让非技术人员编辑模板时</td>
+</tr>
+<tr>
+<td align="left"><strong>Audio / Video 标签</strong></td>
+<td align="left">知道可以在组件中嵌入音视频</td>
+<td align="left">需要配音、背景音乐、视频叠加时</td>
+</tr>
+<tr>
+<td align="left"><strong>OffthreadVideo</strong></td>
+<td align="left">知道它用于优化大视频性能</td>
+<td align="left">处理长视频或大分辨率时</td>
+</tr>
+<tr>
+<td align="left"><strong>Lambda 云渲染</strong></td>
+<td align="left">知道可以云端批量渲染</td>
+<td align="left">需要规模化生产、CI 集成时</td>
+</tr>
+<tr>
+<td align="left"><strong>Remotion Bundler</strong></td>
+<td align="left">知道它负责打包</td>
+<td align="left">遇到构建问题时</td>
+</tr>
+<tr>
+<td align="left"><strong>Prerender / Still</strong></td>
+<td align="left">知道可以渲染单帧或预渲染</td>
+<td align="left">做缩略图、社交媒体封面时</td>
+</tr>
+<tr>
+<td align="left"><strong>useCurrentFrame 的 extrapolate</strong></td>
+<td align="left">知道 clamp 防止越界</td>
+<td align="left">需要精确控制边界行为时</td>
+</tr>
+<tr>
+<td align="left"><strong>spring()</strong></td>
+<td align="left">知道它提供物理弹性动画</td>
+<td align="left">需要更自然的缓动效果时</td>
+</tr>
+<tr>
+<td align="left"><strong>Easing 函数</strong></td>
+<td align="left">知道有线性/缓入/缓出等</td>
+<td align="left">需要精细控制动画节奏时</td>
+</tr>
+<tr>
+<td align="left"><strong>输入数据 schema</strong></td>
+<td align="left">知道可以用 Zod/JSON Schema 验证</td>
+<td align="left">模板给他人使用时</td>
+</tr>
+<tr>
+<td align="left"><strong>绝对定位 vs Flexbox</strong></td>
+<td align="left">知道两种布局方式</td>
+<td align="left">复杂场景排版时</td>
+</tr>
+<tr>
+<td align="left"><strong>Tailwind CSS</strong></td>
+<td align="left">知道可以用但非必须</td>
+<td align="left">想快速写样式时</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="7-天学习路径">7 天学习路径</h2>
+<h3 id="day-1环境搭建-第一个动画">Day 1：环境搭建 + 第一个动画</h3>
+<p><strong>目标</strong>：跑通开发环境，理解「组件 = 帧」范式。</p>
+<pre><code class="language-bash">npx create-video@latest my-first-video
+cd my-first-video
+npm install
+npx remotion preview
+</code></pre>
+<p><strong>产出</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 能在浏览器中看到默认视频播放</li>
+<li><input disabled="" type="checkbox"> 修改组件代码，保存后看到画面变化</li>
+<li><input disabled="" type="checkbox"> 理解 Composition 的 FPS、duration 设置</li>
+</ul>
+<p><strong>验证</strong>：把默认视频改成一个红色方块从左移到右。</p>
+<hr>
+<h3 id="day-2interpolate-多属性动画">Day 2：interpolate + 多属性动画</h3>
+<p><strong>目标</strong>：掌握 interpolate，能控制多个 CSS 属性。</p>
+<p><strong>产出</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 方块能同时做位移、缩放、旋转、透明度变化</li>
+<li><input disabled="" type="checkbox"> 理解 <code>extrapolateLeft</code>/<code>extrapolateRight</code> 的 clamp 行为</li>
+<li><input disabled="" type="checkbox"> 能用 <code>useVideoConfig()</code> 获取尺寸信息</li>
+</ul>
+<p><strong>验证</strong>：做一个「弹出效果」——方块从 0 缩放到 1，同时从下方滑入，同时淡入。</p>
+<hr>
+<h3 id="day-3sequence-series-组合场景">Day 3：Sequence + Series 组合场景</h3>
+<p><strong>目标</strong>：能把多个场景串联成完整视频。</p>
+<p><strong>产出</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 创建 3 个场景组件（标题、正文、结尾）</li>
+<li><input disabled="" type="checkbox"> 用 Series 按顺序串联</li>
+<li><input disabled="" type="checkbox"> 每个场景内的动画基于相对帧号</li>
+</ul>
+<p><strong>验证</strong>：制作一个 9 秒视频：标题（3s）→ 数据图表（3s）→ 结尾 CTA（3s）。</p>
+<hr>
+<h3 id="day-4数据驱动模板">Day 4：数据驱动模板</h3>
+<p><strong>目标</strong>：用 props 传入数据，让模板可复用。</p>
+<p><strong>产出</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 定义 TypeScript 类型描述输入数据</li>
+<li><input disabled="" type="checkbox"> 组件从 props 读取标题、数据、颜色等</li>
+<li><input disabled="" type="checkbox"> 同一组件，换数据生成不同内容的视频</li>
+</ul>
+<p><strong>验证</strong>：创建一个「每日数据报告」模板，传入不同数据生成不同视频。</p>
+<hr>
+<h3 id="day-5真实任务-数据可视化视频">Day 5：真实任务 — 数据可视化视频</h3>
+<p><strong>目标</strong>：完成一个可导出的完整视频。</p>
+<p><strong>任务</strong>：制作一个 30 秒的「GitHub 项目 Star 增长动画」：</p>
+<ol>
+<li>标题场景：显示项目名称</li>
+<li>数据场景：柱状图从 0 增长到目标值</li>
+<li>结尾场景：显示最终数字 + 调用行动</li>
+</ol>
+<p><strong>产出</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 项目能 <code>npx remotion render</code> 导出 MP4</li>
+<li><input disabled="" type="checkbox"> 视频包含标题、数据动画、结尾</li>
+<li><input disabled="" type="checkbox"> 数据通过 props 传入，可替换</li>
+</ul>
+<p><strong>验证</strong>：导出视频，发给朋友看，确认他们能看懂内容。</p>
+<hr>
+<h3 id="day-6样式进阶-代码优化">Day 6：样式进阶 + 代码优化</h3>
+<p><strong>目标</strong>：提升视觉质量，学习组件化。</p>
+<p><strong>产出</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 使用渐变、阴影、圆角等 CSS 美化</li>
+<li><input disabled="" type="checkbox"> 把重复代码提取为子组件</li>
+<li><input disabled="" type="checkbox"> 理解 Remotion 的渲染机制（纯 JS、无 DOM 依赖）</li>
+</ul>
+<p><strong>验证</strong>：把 Day 5 的视频视觉质量提升一个档次。</p>
+<hr>
+<h3 id="day-7总结-下一步规划">Day 7：总结 + 下一步规划</h3>
+<p><strong>目标</strong>：回顾最小知识集，规划进阶方向。</p>
+<p><strong>产出</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 能回答所有「检验问题」</li>
+<li><input disabled="" type="checkbox"> 知道接下来该学什么（Audio？Lambda？复杂动画？）</li>
+<li><input disabled="" type="checkbox"> 把项目推到 GitHub，写好 README</li>
+</ul>
+<hr>
+<h2 id="真实任务">真实任务</h2>
+<h3 id="任务制作一个今日天气参数化视频模板">任务：制作一个「今日天气」参数化视频模板</h3>
+<p><strong>要求</strong>：</p>
+<ol>
+<li>用 React/TypeScript 创建 Remotion 项目</li>
+<li>定义数据类型：<code>{ city: string, temp: number, condition: string, icon: string }</code></li>
+<li>创建 3 个场景：<ul>
+<li><strong>开场</strong>（0-60 帧）：城市名 + 天气图标，从上方滑入</li>
+<li><strong>数据展示</strong>（60-150 帧）：温度数字从 0 计数到目标值，天气状态文字淡入</li>
+<li><strong>结尾</strong>（150-180 帧）：所有元素缩小，显示「今日天气」标题</li>
+</ul>
+</li>
+<li>用 Series 串联三个场景</li>
+<li>导出为 MP4（1080p，30fps）</li>
+<li>换一组数据再导出一个视频，验证模板可复用</li>
+</ol>
+<p><strong>完成标准</strong>：</p>
+<ul>
+<li><input disabled="" type="checkbox"> <code>npx remotion render</code> 成功导出两个 MP4 文件</li>
+<li><input disabled="" type="checkbox"> 两个视频内容不同但结构一致</li>
+<li><input disabled="" type="checkbox"> 代码结构清晰，组件可复用</li>
+</ul>
+<hr>
+<h2 id="检验问题">检验问题</h2>
+<h3 id="概念理解">概念理解</h3>
+<ol>
+<li><p><strong>Remotion 中，一帧画面是怎么产生的？</strong></p>
+<blockquote>
+<p>一个 React 组件在某一帧号下的渲染结果。Remotion 调用组件，传入当前帧号，拿到 JSX 输出，截图。</p>
+</blockquote>
+</li>
+<li><p><code>useCurrentFrame()</code> 和 <code>useVideoConfig()</code> 有什么区别？</p>
+<blockquote>
+<p><code>useCurrentFrame()</code> 返回当前帧号（0, 1, 2...），用于控制动画进度。<code>useVideoConfig()</code> 返回视频配置（FPS、宽高、总帧数），用于计算和响应式布局。</p>
+</blockquote>
+</li>
+<li><p><code>interpolate(frame, [0, 30], [0, 500])</code> 在第 15 帧时返回什么？</p>
+<blockquote>
+<p>250。线性插值，15 是 0-30 的中点，所以输出是 0-500 的中点 250。</p>
+</blockquote>
+</li>
+<li><p><code>&lt;Sequence from={30} durationInFrames={60}&gt;</code> 中的组件，在第 45 帧时 <code>useCurrentFrame()</code> 返回什么？</p>
+<blockquote>
+<p>15。Sequence 内部的帧号是相对的，从 0 开始。45 - 30 = 15。</p>
+</blockquote>
+</li>
+<li><p>为什么说「Remotion 不提供动画 API」？</p>
+<blockquote>
+<p>因为动画完全通过 CSS 属性 + <code>interpolate()</code> 实现。Remotion 只负责「在每一帧调用你的组件」，动画效果由你用标准 CSS 控制。</p>
+</blockquote>
+</li>
+</ol>
+<h3 id="实践判断">实践判断</h3>
+<ol start="6">
+<li><p>如果 <code>interpolate</code> 的输入范围是 <code>[0, 100]</code>，但当前帧是 150，默认会发生什么？</p>
+<blockquote>
+<p>会继续外推（extrapolate），输出超过目标值。加 <code>{ extrapolateRight: &#39;clamp&#39; }</code> 可以限制在最大值。</p>
+</blockquote>
+</li>
+<li><p>想让一个元素在视频播放到一半时出现，用什么方式？</p>
+<blockquote>
+<p>用 <code>&lt;Sequence from={halfFrame}&gt;</code> 包裹，或用 <code>interpolate</code> 控制 <code>opacity</code> 在中间帧从 0 变 1。</p>
+</blockquote>
+</li>
+<li><p>Remotion 渲染视频时，是实时录制屏幕吗？</p>
+<blockquote>
+<p>不是。它在 Node.js 环境中逐帧调用 React 组件，截图保存为图片序列，再用 FFmpeg 合成视频。所以渲染速度取决于组件复杂度和硬件。</p>
+</blockquote>
+</li>
+</ol>
+<hr>
+<h2 id="下一步进阶方向">下一步进阶方向</h2>
+<p>掌握最小知识集后，按需选择：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">方向</th>
+<th align="left">适合场景</th>
+<th align="left">学习资源</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Audio + OffthreadVideo</strong></td>
+<td align="left">需要配音、背景音乐、视频叠加</td>
+<td align="left">Remotion 官方文档 Audio/Video 章节</td>
+</tr>
+<tr>
+<td align="left"><strong>spring() 物理动画</strong></td>
+<td align="left">需要弹性、自然的缓动效果</td>
+<td align="left">Remotion 官方文档 Animation 章节</td>
+</tr>
+<tr>
+<td align="left"><strong>Lambda 云渲染</strong></td>
+<td align="left">需要规模化批量渲染、CI 集成</td>
+<td align="left">Remotion Cloud 文档</td>
+</tr>
+<tr>
+<td align="left"><strong>Remotion Studio</strong></td>
+<td align="left">让非技术人员编辑模板</td>
+<td align="left">Remotion 官方文档 Studio 章节</td>
+</tr>
+<tr>
+<td align="left"><strong>Three.js + Remotion</strong></td>
+<td align="left">需要 3D 场景和动画</td>
+<td align="left">社区示例和模板</td>
+</tr>
+<tr>
+<td align="left"><strong>Zod 数据校验</strong></td>
+<td align="left">模板给团队使用，需要类型安全</td>
+<td align="left">Zod 官方文档 + Remotion 输入校验</td>
+</tr>
+</tbody></table></div>
+<hr>
+<p><em>基于「最小知识集学习法」框架生成</em>
+<em>适用对象：有 React/TypeScript 基础的开发者</em>
+<em>预计学习时间：7 天，每天 1-2 小时</em></p>
+
+        <footer>
+          <p>本页文字来自仓库 Markdown，由发布流程原样转成网页。<a href="https://github.com/11010tianyi/awesome-ai-video-editing">awesome-ai-video-editing</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

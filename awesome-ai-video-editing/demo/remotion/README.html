@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remotion 程序化视频 Demo · Awesome AI Video Editing</title>
+  <meta name="description" content="从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <header class="sidebar">
+      <a class="brand" href="../../index.html">Awesome AI Video Editing</a>
+      <p class="tagline">从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱</p>
+      <nav aria-label="目录">
+        <p class="nav-label">项目总览</p>
+        <a href="../../index.html">Awesome AI Video Editing</a>
+        <p class="nav-label">学习文档</p>
+        <a href="../../docs/AI电影短剧制作学习文档.html">AI 电影与短剧制作学习文档（初稿）</a>
+        <p class="nav-label">相关性资源集</p>
+        <a href="../../相关性资源集/AI剪辑提效_全网高相关性项目清单.html">AI 剪辑提效— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/程序化视频生成_全网高相关性项目清单.html">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/AI剪辑提效vs程序化视频生成.html">完整对比分析</a>
+        <p class="nav-label">可运行示例</p>
+        <a href="README.html" aria-current="page">Remotion 程序化视频 Demo</a>
+        <a href="最小知识集学习手册.html">Remotion 程序化视频 — 最小知识集学习手册</a>
+        <a href="../hyperframes/README.html">HyperFrames Demo</a>
+        <a href="../hyperframes/最小知识集学习手册.html">HyperFrames 最小知识集学习手册</a>
+      </nav>
+    </header>
+    <div class="sheet">
+      <main id="content">
+        <p class="source">原文 <a href="https://github.com/11010tianyi/awesome-ai-video-editing/blob/main/demo/remotion/README.md">demo/remotion/README.md</a></p>
+<h1 id="remotion-程序化视频-demo">Remotion 程序化视频 Demo</h1>
+<blockquote>
+<p>基于 React/TypeScript 的数据驱动视频模板，使用 <a href="https://www.remotion.dev/" target="_blank" rel="noopener noreferrer">Remotion</a> 构建。</p>
+</blockquote>
+<h2 id="快速开始">快速开始</h2>
+<h3 id="安装依赖">安装依赖</h3>
+<pre><code class="language-bash">npm install
+</code></pre>
+<h3 id="预览视频">预览视频</h3>
+<pre><code class="language-bash">npm run preview
+</code></pre>
+<p>浏览器会打开 Remotion Studio，实时预览视频效果。</p>
+<h3 id="渲染单个视频">渲染单个视频</h3>
+<pre><code class="language-bash">npm run render
+</code></pre>
+<p>输出 <code>output.mp4</code>（1080p, 30fps）。</p>
+<h3 id="批量渲染3-个示例数据集">批量渲染（3 个示例数据集）</h3>
+<pre><code class="language-bash">npm run render-all
+</code></pre>
+<p>输出：</p>
+<ul>
+<li><code>output-github-stars.mp4</code> — GitHub Star 增长趋势</li>
+<li><code>output-user-growth.mp4</code> — 月活用户增长</li>
+<li><code>output-sales.mp4</code> — 产品销售额</li>
+</ul>
+<h2 id="项目结构">项目结构</h2>
+<pre><code>demo/remotion/
+├── src/
+│   ├── index.ts          # Remotion 入口
+│   ├── Root.tsx           # Composition 注册
+│   ├── MainVideo.tsx      # 主视频组件（3 个场景）
+│   └── data.ts            # 示例数据集
+├── render-all.ts          # 批量渲染脚本
+├── package.json
+├── tsconfig.json
+└── remotion.config.ts
+</code></pre>
+<h2 id="自定义数据">自定义数据</h2>
+<p>编辑 <code>src/data.ts</code>，修改或添加数据集：</p>
+<pre><code class="language-typescript">export const myData: VideoData = {
+  title: &quot;我的数据报告&quot;,
+  data: [
+    { label: &quot;类别A&quot;, value: 100, color: &quot;#e94560&quot; },
+    { label: &quot;类别B&quot;, value: 250, color: &quot;#0f3460&quot; },
+  ],
+};
+</code></pre>
+<p>然后在 <code>render-all.ts</code> 中添加配置即可。</p>
+<h2 id="学习手册">学习手册</h2>
+<p>详见 <a href="最小知识集学习手册.html">最小知识集学习手册.html</a>。</p>
+
+        <footer>
+          <p>本页文字来自仓库 Markdown，由发布流程原样转成网页。<a href="https://github.com/11010tianyi/awesome-ai-video-editing">awesome-ai-video-editing</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

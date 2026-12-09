@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HyperFrames 最小知识集学习手册 · Awesome AI Video Editing</title>
+  <meta name="description" content="从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <header class="sidebar">
+      <a class="brand" href="../../index.html">Awesome AI Video Editing</a>
+      <p class="tagline">从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱</p>
+      <nav aria-label="目录">
+        <p class="nav-label">项目总览</p>
+        <a href="../../index.html">Awesome AI Video Editing</a>
+        <p class="nav-label">学习文档</p>
+        <a href="../../docs/AI电影短剧制作学习文档.html">AI 电影与短剧制作学习文档（初稿）</a>
+        <p class="nav-label">相关性资源集</p>
+        <a href="../../相关性资源集/AI剪辑提效_全网高相关性项目清单.html">AI 剪辑提效— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/程序化视频生成_全网高相关性项目清单.html">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</a>
+        <a href="../../相关性资源集/AI剪辑提效vs程序化视频生成.html">完整对比分析</a>
+        <p class="nav-label">可运行示例</p>
+        <a href="../remotion/README.html">Remotion 程序化视频 Demo</a>
+        <a href="../remotion/最小知识集学习手册.html">Remotion 程序化视频 — 最小知识集学习手册</a>
+        <a href="README.html">HyperFrames Demo</a>
+        <a href="最小知识集学习手册.html" aria-current="page">HyperFrames 最小知识集学习手册</a>
+      </nav>
+    </header>
+    <div class="sheet">
+      <main id="content">
+        <p class="source">原文 <a href="https://github.com/11010tianyi/awesome-ai-video-editing/blob/main/demo/hyperframes/%E6%9C%80%E5%B0%8F%E7%9F%A5%E8%AF%86%E9%9B%86%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C.md">demo/hyperframes/最小知识集学习手册.md</a></p>
+<h1 id="hyperframes-最小知识集学习手册">HyperFrames 最小知识集学习手册</h1>
+<blockquote>
+<p>基于最小知识集学习法，快速掌握 HyperFrames（HTML→MP4）</p>
+</blockquote>
+<hr>
+<h2 id="一最小知识集3-个核心概念">一、最小知识集：3 个核心概念</h2>
+<p>掌握这 3 个概念，你就能用 HyperFrames 生成视频。</p>
+<h3 id="1-hyperframes-是什么">1. HyperFrames 是什么</h3>
+<blockquote>
+<p><strong>HyperFrames = HTML 动画 + Puppeteer 截图 + FFmpeg 合成 MP4</strong></p>
+</blockquote>
+<p>核心流程：</p>
+<pre><code>HTML/CSS/GSAP 动画  →  Puppeteer 每帧截图  →  FFmpeg 合成  →  输出 MP4
+</code></pre>
+<p><strong>类比理解</strong>：如果 Remotion 是「React 版 After Effects」，那 HyperFrames 就是「HTML 版 Slidev + 自动渲染」。</p>
+<h3 id="2-composition合成是什么">2. Composition（合成）是什么</h3>
+<blockquote>
+<p><strong>Composition = 一个 HTML 页面，里面包含所有动画元素和时序</strong></p>
+</blockquote>
+<p>关键属性（必须掌握）：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>属性</th>
+<th>说明</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>data-composition-id</code></td>
+<td>合成 ID</td>
+<td><code>&lt;div data-composition-id=&quot;hero&quot;&gt;</code></td>
+</tr>
+<tr>
+<td><code>class=&quot;clip&quot;</code></td>
+<td>裁剪容器</td>
+<td><code>&lt;div class=&quot;clip&quot;&gt;</code></td>
+</tr>
+<tr>
+<td><code>data-start</code></td>
+<td>元素出现时间</td>
+<td><code>data-start=&quot;0.5&quot;</code> = 0.5秒</td>
+</tr>
+<tr>
+<td><code>data-duration</code></td>
+<td>元素持续时间</td>
+<td><code>data-duration=&quot;1.0&quot;</code> = 1秒</td>
+</tr>
+<tr>
+<td><code>data-width</code></td>
+<td>画面宽度</td>
+<td><code>data-width=&quot;1920&quot;</code></td>
+</tr>
+<tr>
+<td><code>data-height</code></td>
+<td>画面高度</td>
+<td><code>data-height=&quot;1080&quot;</code></td>
+</tr>
+</tbody></table></div>
+<h3 id="3-hywen-的-7-步-skill-使用">3. Hywen 的 7 步 Skill 使用</h3>
+<blockquote>
+<p><strong>Hywen 的 7 步技能是 HyperFrames 的核心工作流</strong></p>
+</blockquote>
+<pre><code>Capture → Design → Script → Storyboard → VO + Timing → Build → Validate
+</code></pre>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>命令</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Capture</td>
+<td><code>npx skills add heygen-com/hyperframes</code></td>
+<td>安装技能</td>
+</tr>
+<tr>
+<td>2. Design</td>
+<td><code>/hyperframes</code></td>
+<td>编写合成</td>
+</tr>
+<tr>
+<td>3. Script</td>
+<td><code>/hyperframes-cli</code></td>
+<td>CLI 操作</td>
+</tr>
+<tr>
+<td>4. Storyboard</td>
+<td><code>/gsap</code></td>
+<td>GSAP 动画</td>
+</tr>
+<tr>
+<td>5. VO + Timing</td>
+<td>-</td>
+<td>配音+时序</td>
+</tr>
+<tr>
+<td>6. Build</td>
+<td><code>npx hyperframes render</code></td>
+<td>渲染</td>
+</tr>
+<tr>
+<td>7. Validate</td>
+<td><code>npx hyperframes validate</code></td>
+<td>验证</td>
+</tr>
+</tbody></table></div>
+<p><strong>关键区别</strong>：Remotion 用 React 组件，HyperFrames 用 HTML + GSAP 动画。</p>
+<hr>
+<h2 id="二边界知识10-个关键细节">二、边界知识：10 个关键细节</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>细节</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><code>index.html</code></td>
+<td>每个合成是一个 HTML 文件</td>
+</tr>
+<tr>
+<td>2</td>
+<td>GSAP 注册</td>
+<td>必须 <code>gsap.registerEffect()</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>clip 类名</td>
+<td>必须使用 <code>class=&quot;clip&quot;</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td>data-* 时序</td>
+<td>所有动画时序用 <code>data-*</code> 属性</td>
+</tr>
+<tr>
+<td>5</td>
+<td>assets/</td>
+<td>图片、音频放 assets/ 目录</td>
+</tr>
+<tr>
+<td>6</td>
+<td>渲染命令</td>
+<td><code>npx hyperframes render</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td>预览命令</td>
+<td><code>npx hyperframes preview</code></td>
+</tr>
+<tr>
+<td>8</td>
+<td>输出格式</td>
+<td>MP4, 1920x1080, 30fps</td>
+</tr>
+<tr>
+<td>9</td>
+<td>GSAP 动画</td>
+<td>支持 timeline, stagger, easing</td>
+</tr>
+<tr>
+<td>10</td>
+<td>多合成</td>
+<td>一个项目可以有多个 Composition</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="三非核心知识暂时跳过">三、非核心知识（暂时跳过）</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>知识点</th>
+<th>为什么跳过</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自定义字体</td>
+<td>字体已内置</td>
+</tr>
+<tr>
+<td>音频同步</td>
+<td>demo 不含配音</td>
+</tr>
+<tr>
+<td>多场景切换</td>
+<td>先掌握单场景</td>
+</tr>
+<tr>
+<td>自定义转场</td>
+<td>先掌握基础动画</td>
+</tr>
+<tr>
+<td>3D 动画</td>
+<td>先掌握 2D 动画</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="四学习路径">四、学习路径</h2>
+<pre><code>第 1 天：理解 Composition 结构 → 能修改文字/颜色/时序
+第 2 天：掌握 GSAP 动画基础 → 能添加简单动画
+第 3 天：尝试 AI Coding 工具 → 用 AI 生成完整 Composition
+第 4 天：输出第一个视频 → 渲染并导出 MP4
+第 5 天：尝试不同内容类型 → 数据视频、产品展示、故事视频
+</code></pre>
+<hr>
+<h2 id="五与-remotion-对比">五、与 Remotion 对比</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>HyperFrames</th>
+<th>Remotion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>技术栈</td>
+<td>HTML + GSAP + Puppeteer</td>
+<td>React + Webpack</td>
+</tr>
+<tr>
+<td>定义方式</td>
+<td>HTML 文件</td>
+<td>React 组件</td>
+</tr>
+<tr>
+<td>动画引擎</td>
+<td>GSAP</td>
+<td>CSS/Framer Motion</td>
+</tr>
+<tr>
+<td>AI 友好度</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td>学习曲线</td>
+<td>低</td>
+<td>中</td>
+</tr>
+<tr>
+<td>资源占用</td>
+<td>低</td>
+<td>中</td>
+</tr>
+<tr>
+<td>适合场景</td>
+<td>文字视频、数据视频</td>
+<td>复杂动画、交互视频</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="六快速验证">六、快速验证</h2>
+<p>完成以下验证，说明你掌握了最小知识集：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 能说出 HyperFrames 的核心流程</li>
+<li><input disabled="" type="checkbox"> 能修改 Composition 的文字/颜色/时序</li>
+<li><input disabled="" type="checkbox"> 能添加简单的 GSAP 动画</li>
+<li><input disabled="" type="checkbox"> 能渲染出第一个视频</li>
+</ul>
+<hr>
+<h2 id="七hywen-的-7-步-skill-详解">七、Hywen 的 7 步 Skill 详解</h2>
+<h3 id="1-capture截图资源">1. Capture（截图/资源）</h3>
+<pre><code class="language-bash">npx skills add heygen-com/hyperframes
+</code></pre>
+<p>安装技能后，AI 会自动识别项目中的资产。</p>
+<h3 id="2-design设计">2. Design（设计）</h3>
+<p>在 Claude Code/Cursor 中输入：</p>
+<pre><code>/hyperframes
+</code></pre>
+<p>AI 会帮你编写正确的 Composition 代码。</p>
+<h3 id="3-script脚本">3. Script（脚本）</h3>
+<p>在 Claude Code/Cursor 中输入：</p>
+<pre><code>/hyperframes-cli
+</code></pre>
+<p>AI 会帮你执行 CLI 命令。</p>
+<h3 id="4-storyboard故事板">4. Storyboard（故事板）</h3>
+<p>在 Claude Code/Cursor 中输入：</p>
+<pre><code>/gsap
+</code></pre>
+<p>AI 会帮你编写 GSAP 动画代码。</p>
+<h3 id="5-vo-timing配音时序">5. VO + Timing（配音+时序）</h3>
+<p>添加音频文件到 assets/ 目录，AI 会自动同步时序。</p>
+<h3 id="6-build构建">6. Build（构建）</h3>
+<pre><code class="language-bash">npx hyperframes render
+</code></pre>
+<p>渲染出 MP4 视频。</p>
+<h3 id="7-validate验证">7. Validate（验证）</h3>
+<pre><code class="language-bash">npx hyperframes validate
+</code></pre>
+<p>验证 Composition 是否正确。</p>
+<hr>
+<h2 id="附录学习资源">附录：学习资源</h2>
+<ul>
+<li><a href="https://hyperframes.com" target="_blank" rel="noopener noreferrer">HyperFrames 官网</a></li>
+<li><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">GitHub 仓库</a></li>
+<li><a href="https://greensock.com/gsap/" target="_blank" rel="noopener noreferrer">GSAP 文档</a></li>
+</ul>
+
+        <footer>
+          <p>本页文字来自仓库 Markdown，由发布流程原样转成网页。<a href="https://github.com/11010tianyi/awesome-ai-video-editing">awesome-ai-video-editing</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
