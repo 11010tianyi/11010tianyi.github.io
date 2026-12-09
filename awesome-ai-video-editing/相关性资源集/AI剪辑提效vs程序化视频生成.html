@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>完整对比分析 · Awesome AI Video Editing</title>
+  <meta name="description" content="从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <header class="sidebar">
+      <a class="brand" href="../index.html">Awesome AI Video Editing</a>
+      <p class="tagline">从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱</p>
+      <nav aria-label="目录">
+        <p class="nav-label">项目总览</p>
+        <a href="../index.html">Awesome AI Video Editing</a>
+        <p class="nav-label">学习文档</p>
+        <a href="../docs/AI电影短剧制作学习文档.html">AI 电影与短剧制作学习文档（初稿）</a>
+        <p class="nav-label">相关性资源集</p>
+        <a href="AI剪辑提效_全网高相关性项目清单.html">AI 剪辑提效— 全网高相关性项目集合</a>
+        <a href="程序化视频生成_全网高相关性项目清单.html">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</a>
+        <a href="AI剪辑提效vs程序化视频生成.html" aria-current="page">完整对比分析</a>
+        <p class="nav-label">可运行示例</p>
+        <a href="../demo/remotion/README.html">Remotion 程序化视频 Demo</a>
+        <a href="../demo/remotion/最小知识集学习手册.html">Remotion 程序化视频 — 最小知识集学习手册</a>
+        <a href="../demo/hyperframes/README.html">HyperFrames Demo</a>
+        <a href="../demo/hyperframes/最小知识集学习手册.html">HyperFrames 最小知识集学习手册</a>
+      </nav>
+    </header>
+    <div class="sheet">
+      <main id="content">
+        <p class="source">原文 <a href="https://github.com/11010tianyi/awesome-ai-video-editing/blob/main/%E7%9B%B8%E5%85%B3%E6%80%A7%E8%B5%84%E6%BA%90%E9%9B%86/AI%E5%89%AA%E8%BE%91%E6%8F%90%E6%95%88vs%E7%A8%8B%E5%BA%8F%E5%8C%96%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.md">相关性资源集/AI剪辑提效vs程序化视频生成.md</a></p>
+<p>完整对比分析</p>
+<h2 id="核心结论两个赛道的本质区别">核心结论：两个赛道的本质区别</h2>
+<p><a href="AI剪辑提效_全网高相关性项目清单.html">AI剪辑提效_全网高相关性项目清单.html</a>（38 个工具）和 Remotion/Hyperframes 所代表的赛道，分歧不是功能层面，而是<strong>生产范式</strong>完全不同。</p>
+<p><strong>清单里的工具，原料是&quot;现有视频&quot;</strong>。用户的工作流是：有素材 → AI帮你更快剪/修/生成。哪怕是 MoneyPrinterTurbo 这种端到端工具，它的逻辑也是：给我一个主题 → 我去抓素材回来拼。操作对象是<strong>时间轴和媒体文件</strong>。</p>
+<p><strong>Remotion 的原料是&quot;代码和数据&quot;</strong>。不存在&quot;导入素材&quot;这个步骤——视频帧由 React 组件渲染出来。Hyperframes 同样从代码出发，但是写 HTML 再渲染成视频。操作对象是<strong>程序逻辑</strong>。</p>
+<hr>
+<h2 id="这个细分赛道值得试的就3个">这个细分赛道值得试的，就3个</h2>
+<p><a href="AI剪辑提效_全网高相关性项目清单.html">AI 剪辑提效清单</a> 的 38 个工具里，没有把 Remotion 赛道当作主体。程序化视频生成已经另列成清单，见 <a href="程序化视频生成_全网高相关性项目清单.html">程序化视频生成_全网高相关性项目清单.html</a>。下面仍是当时认为值得先试的几个：</p>
+<p><strong>必试（成熟可用）</strong></p>
+<ul>
+<li><strong>Remotion</strong> 本体：最完整，有付费云渲染（Lambda），社区活跃，开源。适合做数据可视化视频、程序化广告、开发者工具演示。</li>
+<li><strong>Motion Canvas</strong>：动画表现力比 Remotion 强，TypeScript 原生，适合做技术讲解动画。</li>
+</ul>
+<p><strong>值得关注（另一条代码生成视频的路）</strong></p>
+<ul>
+<li><strong>Hyperframes</strong>：本仓库里的定位是写 HTML、再渲染成视频，并有可运行示例 <a href="../demo/hyperframes/README.html">demo/hyperframes</a>。它不是用来生成 Remotion 代码的。成熟度仍需按自己的片子实测。</li>
+</ul>
+<p>Revideo（Remotion 的服务端 fork）如果你有批量渲染场景也值得看，但面向的是工程用途而非内容创作。</p>
+<hr>
+<h2 id="与清单的交界地带">与清单的交界地带</h2>
+<p>两个赛道唯一的重叠点在 <strong>FFmpeg</strong>——它是 LosslessCut 等工具的底层引擎，Remotion 的渲染管线也依赖它。但 FFmpeg 本身不属于任何一个赛道，它是基础设施。</p>
+<p>这个分类已经在仓库里：与「AI 剪辑提效」并列的「程序化视频生成」见 <a href="程序化视频生成_全网高相关性项目清单.html">程序化视频生成_全网高相关性项目清单.html</a>，可运行示例在 <code>demo/remotion</code> 和 <code>demo/hyperframes</code>。</p>
+<p>用提示词和参考图做电影级短剧，既不是剪已有素材，也不是用 Remotion 写视频代码。那条入门路径见 <a href="../docs/AI电影短剧制作学习文档.html">AI电影短剧制作学习文档</a>。</p>
+
+<figure class="diagram">
+  <img src="AI剪辑提效vs程序化视频生成.png" alt="对比可视化图">
+  <figcaption>对比可视化图</figcaption>
+</figure>
+
+        <footer>
+          <p>本页文字来自仓库 Markdown，由发布流程原样转成网页。<a href="https://github.com/11010tianyi/awesome-ai-video-editing">awesome-ai-video-editing</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

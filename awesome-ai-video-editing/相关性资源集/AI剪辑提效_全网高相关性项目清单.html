@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 剪辑提效— 全网高相关性项目集合 · Awesome AI Video Editing</title>
+  <meta name="description" content="从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <header class="sidebar">
+      <a class="brand" href="../index.html">Awesome AI Video Editing</a>
+      <p class="tagline">从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱</p>
+      <nav aria-label="目录">
+        <p class="nav-label">项目总览</p>
+        <a href="../index.html">Awesome AI Video Editing</a>
+        <p class="nav-label">学习文档</p>
+        <a href="../docs/AI电影短剧制作学习文档.html">AI 电影与短剧制作学习文档（初稿）</a>
+        <p class="nav-label">相关性资源集</p>
+        <a href="AI剪辑提效_全网高相关性项目清单.html" aria-current="page">AI 剪辑提效— 全网高相关性项目集合</a>
+        <a href="程序化视频生成_全网高相关性项目清单.html">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</a>
+        <a href="AI剪辑提效vs程序化视频生成.html">完整对比分析</a>
+        <p class="nav-label">可运行示例</p>
+        <a href="../demo/remotion/README.html">Remotion 程序化视频 Demo</a>
+        <a href="../demo/remotion/最小知识集学习手册.html">Remotion 程序化视频 — 最小知识集学习手册</a>
+        <a href="../demo/hyperframes/README.html">HyperFrames Demo</a>
+        <a href="../demo/hyperframes/最小知识集学习手册.html">HyperFrames 最小知识集学习手册</a>
+      </nav>
+    </header>
+    <div class="sheet">
+      <main id="content">
+        <p class="source">原文 <a href="https://github.com/11010tianyi/awesome-ai-video-editing/blob/main/%E7%9B%B8%E5%85%B3%E6%80%A7%E8%B5%84%E6%BA%90%E9%9B%86/AI%E5%89%AA%E8%BE%91%E6%8F%90%E6%95%88_%E5%85%A8%E7%BD%91%E9%AB%98%E7%9B%B8%E5%85%B3%E6%80%A7%E9%A1%B9%E7%9B%AE%E6%B8%85%E5%8D%95.md">相关性资源集/AI剪辑提效_全网高相关性项目清单.md</a></p>
+<h1 id="ai-剪辑提效-全网高相关性项目集合">AI 剪辑提效— 全网高相关性项目集合</h1>
+<blockquote>
+<p><strong>说明</strong>：本文档以本仓库「AI 视频剪辑提效工具全景图谱」定位为锚点，汇总主题高度相关的开源项目、在线工具、桌面软件与移动端应用，并补充同类高相关条目。<br><strong>排序规则</strong>：按 <strong>与本项目主题的相关性得分（10 分制，高→低）</strong> 降序排列；同分按「开源项目 → 在线工具 → 桌面软件 → 移动端 App」大致分组。</p>
+<p><strong>状态（2026-11-22）</strong>：下面的排序和条目主体仍是 2025 年 1 月的整理；2026-11-22 做了一轮外链验活：修正度加剪辑（改为百度 AIGC 入口 <a href="https://aigc.baidu.com/）、万兴喵影（改为国际站）与二剪助手（补官网链接）三处链接，删除两轮实测不可达且无可验证官方替代入口的随心剪、快影（官网链接）、智影、清影四条（快影的" target="_blank" rel="noopener noreferrer">https://aigc.baidu.com/）、万兴喵影（改为国际站）与二剪助手（补官网链接）三处链接，删除两轮实测不可达且无可验证官方替代入口的随心剪、快影（官网链接）、智影、清影四条（快影的</a> App 条目无链接，保留）。仓库 README 在此之后另外写进了 <a href="https://videos.social/" target="_blank" rel="noopener noreferrer">videos.social</a>。程序化视频生成不在本清单里。电影级短剧的入门学习路径见 <a href="../docs/AI电影短剧制作学习文档.html">AI电影短剧制作学习文档</a>。</p>
+</blockquote>
+<p><strong>相关性打分维度（综合）</strong>  </p>
+<ol>
+<li>是否直接解决 <strong>AI 视频剪辑提效</strong> 核心问题（自动剪辑、字幕生成、批量处理等）；  </li>
+<li>是否 <strong>开源可定制</strong>（与本仓库「技术探索」定位接近）；  </li>
+<li>是否 <strong>即开即用</strong>（与本仓库「快速上手」诉求接近）；  </li>
+<li>是否 <strong>覆盖多种剪辑场景</strong>（生活 Vlog、短视频矩阵、知识类、影视后期等）；  </li>
+<li>社区活跃度与 GitHub Star 数（开源项目）。</li>
+</ol>
+<hr>
+<h2 id="相关性排序总表含链接直达">相关性排序总表（含链接直达）</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="center">排序</th>
+<th align="center">相关性</th>
+<th align="left">名称</th>
+<th align="left">类型</th>
+<th align="left">链接直达</th>
+<th align="left">一句话定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">1</td>
+<td align="center"><strong>10/10</strong></td>
+<td align="left"><strong>MoneyPrinterTurbo</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/harry0703/MoneyPrinterTurbo" target="_blank" rel="noopener noreferrer">https://github.com/harry0703/MoneyPrinterTurbo</a></td>
+<td align="left">一键生成高清短视频（53k+ Stars），AI 脚本+配音+字幕+素材全自动</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center"><strong>10/10</strong></td>
+<td align="left"><strong>AutoCut</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/mli/autocut" target="_blank" rel="noopener noreferrer">https://github.com/mli/autocut</a></td>
+<td align="left">李沐出品，通过字幕自动剪辑视频，文本编辑即视频编辑</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center"><strong>10/10</strong></td>
+<td align="left"><strong>剪映/CapCut</strong></td>
+<td align="left">桌面+移动</td>
+<td align="left"><a href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">https://www.capcut.com/</a></td>
+<td align="left">字节出品，AI 图文成片、智能字幕、一键成片，国内短视频生态标配</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="left"><strong>FunClip</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/alibaba-damo-academy/FunClip" target="_blank" rel="noopener noreferrer">https://github.com/alibaba-damo-academy/FunClip</a></td>
+<td align="left">阿里巴巴达摩院开源，语音识别+视频剪辑一体化工具</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="left"><strong>Video-subtitle-master</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/buxuku/video-subtitle-master" target="_blank" rel="noopener noreferrer">https://github.com/buxuku/video-subtitle-master</a></td>
+<td align="left">批量字幕生成+AI 翻译，基于 Whisper，GUI 操作便捷</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="left"><strong>Descript</strong></td>
+<td align="left">桌面+网页</td>
+<td align="left"><a href="https://www.descript.com/" target="_blank" rel="noopener noreferrer">https://www.descript.com/</a></td>
+<td align="left">文本编辑视频标杆，语音克隆 Overdub，播客/口播剪辑神器</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center"><strong>9/10</strong></td>
+<td align="left"><strong>Video2X</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/k4yt3x/video2x" target="_blank" rel="noopener noreferrer">https://github.com/k4yt3x/video2x</a></td>
+<td align="left">AI 视频超分辨率增强，2024 升级版提速 40%，画质修复首选</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center"><strong>9/10</strong></td>
+<td align="left"><strong>FaceFusion</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/facefusion/facefusion" target="_blank" rel="noopener noreferrer">https://github.com/facefusion/facefusion</a></td>
+<td align="left">AI 换脸+人脸增强，效果惊艳，支持图片/视频换脸</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center"><strong>9/10</strong></td>
+<td align="left"><strong>度加剪辑</strong></td>
+<td align="left">桌面+移动</td>
+<td align="left"><a href="https://aigc.baidu.com/" target="_blank" rel="noopener noreferrer">https://aigc.baidu.com/</a></td>
+<td align="left">百度出品，文字生成视频、智能素材匹配、AI 字幕</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left"><strong>Runway Gen-2/3</strong></td>
+<td align="left">网页</td>
+<td align="left"><a href="https://runwayml.com/" target="_blank" rel="noopener noreferrer">https://runwayml.com/</a></td>
+<td align="left">AI 视频生成与编辑标杆，文本生成视频、绿幕抠像、视频延长</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left"><strong>DaVinci Resolve</strong></td>
+<td align="left">桌面</td>
+<td align="left"><a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener noreferrer">https://www.blackmagicdesign.com/products/davinciresolve</a></td>
+<td align="left">专业级免费剪辑软件，NeuralCut AI 剪辑、调色行业标杆</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left"><strong>Pika Labs</strong></td>
+<td align="left">网页</td>
+<td align="left"><a href="https://pika.art/" target="_blank" rel="noopener noreferrer">https://pika.art/</a></td>
+<td align="left">视频生成与编辑，风格转换，视频延长，创意特效</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left"><strong>可灵 AI</strong></td>
+<td align="left">网页+移动</td>
+<td align="left"><a href="https://klingai.com/" target="_blank" rel="noopener noreferrer">https://klingai.com/</a></td>
+<td align="left">快手可灵，国产视频生成强者，图生视频、视频编辑</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left"><strong>Roop</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/s0md3v/roop" target="_blank" rel="noopener noreferrer">https://github.com/s0md3v/roop</a></td>
+<td align="left">单图换脸工具，操作简单，效果自然</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left"><strong>Video-subtitle-remover (VSR)</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/YaoFANGUK/video-subtitle-remover" target="_blank" rel="noopener noreferrer">https://github.com/YaoFANGUK/video-subtitle-remover</a></td>
+<td align="left">AI 去除视频硬字幕，无损分辨率处理</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left"><strong>必剪</strong></td>
+<td align="left">桌面+移动</td>
+<td align="left"><a href="https://bcut.bilibili.cn/" target="_blank" rel="noopener noreferrer">https://bcut.bilibili.cn/</a></td>
+<td align="left">B站官方剪辑工具，AI 绿幕抠像、鬼畜动画生成</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left"><strong>OpenShot</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://www.openshot.org/" target="_blank" rel="noopener noreferrer">https://www.openshot.org/</a></td>
+<td align="left">跨平台开源视频编辑器，简单易用，适合入门</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left"><strong>即梦 AI</strong></td>
+<td align="left">网页+移动</td>
+<td align="left"><a href="https://jimeng.jianying.com/" target="_blank" rel="noopener noreferrer">https://jimeng.jianying.com/</a></td>
+<td align="left">字节出品，视频生成与编辑，与剪映生态联动</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left"><strong>二剪助手</strong></td>
+<td align="left">桌面+小程序</td>
+<td align="left"><a href="https://erjian.tsiji.com/" target="_blank" rel="noopener noreferrer">https://erjian.tsiji.com/</a></td>
+<td align="left">多视频混剪、批量组合、单视频重组，矩阵运营利器</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left"><strong>Topaz Video AI</strong></td>
+<td align="left">桌面</td>
+<td align="left"><a href="https://www.topazlabs.com/topaz-video-ai" target="_blank" rel="noopener noreferrer">https://www.topazlabs.com/topaz-video-ai</a></td>
+<td align="left">专业级视频增强、去模糊、慢动作补帧</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left"><strong>LosslessCut</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/mifi/lossless-cut" target="_blank" rel="noopener noreferrer">https://github.com/mifi/lossless-cut</a></td>
+<td align="left">无损视频剪切，快速剪辑，保留原始画质</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left"><strong>FFmpeg</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://ffmpeg.org/" target="_blank" rel="noopener noreferrer">https://ffmpeg.org/</a></td>
+<td align="left">视频处理底层工具之王，批量转换/压缩/处理</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>Kdenlive</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://kdenlive.org/" target="_blank" rel="noopener noreferrer">https://kdenlive.org/</a></td>
+<td align="left">KDE 出品开源视频编辑器，功能全面，专业级</td>
+</tr>
+<tr>
+<td align="center">24</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>Olive Video Editor</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://www.olivevideoeditor.org/" target="_blank" rel="noopener noreferrer">https://www.olivevideoeditor.org/</a></td>
+<td align="left">新兴开源视频编辑器，非线性编辑，现代化界面</td>
+</tr>
+<tr>
+<td align="center">25</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>Shotcut</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://www.shotcut.org/" target="_blank" rel="noopener noreferrer">https://www.shotcut.org/</a></td>
+<td align="left">免费开源跨平台编辑器，支持 4K/RAW</td>
+</tr>
+<tr>
+<td align="center">26</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>HandBrake</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://handbrake.fr/" target="_blank" rel="noopener noreferrer">https://handbrake.fr/</a></td>
+<td align="left">视频压缩、格式转换，开源免费</td>
+</tr>
+<tr>
+<td align="center">27</td>
+<td align="center"><strong>6/10</strong></td>
+<td align="left"><strong>Adobe Premiere Pro</strong></td>
+<td align="left">桌面</td>
+<td align="left"><a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noopener noreferrer">https://www.adobe.com/products/premiere.html</a></td>
+<td align="left">专业剪辑天花板，AI 功能逐步增强</td>
+</tr>
+<tr>
+<td align="center">28</td>
+<td align="center"><strong>6/10</strong></td>
+<td align="left"><strong>Adobe Firefly Video</strong></td>
+<td align="left">网页</td>
+<td align="left"><a href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener noreferrer">https://www.adobe.com/products/firefly.html</a></td>
+<td align="left">Adobe AI 视频编辑与生成工具</td>
+</tr>
+<tr>
+<td align="center">29</td>
+<td align="center"><strong>6/10</strong></td>
+<td align="left"><strong>万兴喵影 (Filmora)</strong></td>
+<td align="left">桌面</td>
+<td align="left"><a href="https://filmora.wondershare.com/" target="_blank" rel="noopener noreferrer">https://filmora.wondershare.com/</a></td>
+<td align="left">国产剪辑软件，AI 功能丰富，适合新手</td>
+</tr>
+<tr>
+<td align="center">30</td>
+<td align="center"><strong>6/10</strong></td>
+<td align="left"><strong>来画</strong></td>
+<td align="left">网页+移动</td>
+<td align="left"><a href="https://www.laihua.com/" target="_blank" rel="noopener noreferrer">https://www.laihua.com/</a></td>
+<td align="left">AI 动画视频制作，数字人播报</td>
+</tr>
+<tr>
+<td align="center">31</td>
+<td align="center"><strong>5.5/10</strong></td>
+<td align="left"><strong>Sora</strong></td>
+<td align="left">网页</td>
+<td align="left"><a href="https://openai.com/sora" target="_blank" rel="noopener noreferrer">https://openai.com/sora</a></td>
+<td align="left">OpenAI 视频生成模型，文本生成高质量视频</td>
+</tr>
+<tr>
+<td align="center">32</td>
+<td align="center"><strong>5.5/10</strong></td>
+<td align="left"><strong>Stable Video</strong></td>
+<td align="left">网页</td>
+<td align="left"><a href="https://www.stablevideo.com/" target="_blank" rel="noopener noreferrer">https://www.stablevideo.com/</a></td>
+<td align="left">Stability AI 视频生成工具</td>
+</tr>
+<tr>
+<td align="center">33</td>
+<td align="center"><strong>5.5/10</strong></td>
+<td align="left"><strong>Luma Dream Machine</strong></td>
+<td align="left">网页</td>
+<td align="left"><a href="https://lumalabs.ai/dream-machine" target="_blank" rel="noopener noreferrer">https://lumalabs.ai/dream-machine</a></td>
+<td align="left">Luma AI 视频生成，快速生成高质量视频</td>
+</tr>
+<tr>
+<td align="center">34</td>
+<td align="center"><strong>5.5/10</strong></td>
+<td align="left"><strong>Vidu</strong></td>
+<td align="left">网页</td>
+<td align="left"><a href="https://www.vidu.com/" target="_blank" rel="noopener noreferrer">https://www.vidu.com/</a></td>
+<td align="left">国产视频生成大模型</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="ai-coding-适配度与推荐指数">AI Coding 适配度与推荐指数</h2>
+<blockquote>
+<p><strong>AI Coding 适配度</strong>：衡量工具是否适合被 Codex / Cursor / Claude Code 等 AI coding 工具通过源码、CLI、API、脚本、配置文件进行二次开发、自动化串联或批量任务编排。<br><strong>推荐指数</strong>：在本仓库「AI 视频剪辑提效」主题下，综合实用价值、改造空间、上手成本、稳定性和维护风险后的优先级。</p>
+</blockquote>
+<h3 id="ai-coding-适配度高的优先尝试清单">AI Coding 适配度高的优先尝试清单</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="center">优先级</th>
+<th align="left">工具</th>
+<th align="center">AI Coding 适配度</th>
+<th align="center">推荐指数</th>
+<th align="left">为什么适合 AI Coding</th>
+<th align="left">建议切入方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">P0</td>
+<td align="left"><strong>FFmpeg</strong></td>
+<td align="center"><strong>10/10</strong></td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="left">CLI 稳定、参数化能力极强，几乎所有视频自动化流程都能接入</td>
+<td align="left">先做转码、抽帧、拼接、压缩、字幕烧录脚本</td>
+</tr>
+<tr>
+<td align="center">P0</td>
+<td align="left"><strong>AutoCut</strong></td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="left">字幕驱动剪辑逻辑清晰，适合让 AI 修改剪辑规则和批处理流程</td>
+<td align="left">改造为「识别 → 文本筛选 → 自动裁剪」流水线</td>
+</tr>
+<tr>
+<td align="center">P0</td>
+<td align="left"><strong>MoneyPrinterTurbo</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="left">Python 全链路项目，脚本、配音、字幕、素材、渲染模块都可拆解</td>
+<td align="left">先跑通端到端，再替换文案、素材检索、配音或模板模块</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>FunClip</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left">ASR + 视频剪辑链路明确，适合接入本地模型和批量任务</td>
+<td align="left">做知识类/口播视频的自动粗剪与字幕生成</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>Video-subtitle-master</strong></td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left">Whisper 字幕与翻译场景明确，适合批量自动化</td>
+<td align="left">先做批量字幕生成、翻译、SRT/VTT 工作流</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>Video2X</strong></td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left">画质增强任务天然适合队列化与参数调优</td>
+<td align="left">封装成批量超分、修复、补帧处理节点</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>Video-subtitle-remover (VSR)</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left">目标单一，适合被集成到素材清洗管线</td>
+<td align="left">用作硬字幕清除、二创素材预处理节点</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>FaceFusion</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left">推理流程可脚本化，但涉及肖像、版权与合规风险</td>
+<td align="left">仅在授权素材和内部测试场景中验证</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>LosslessCut</strong></td>
+<td align="center"><strong>7/10</strong></td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left">基于 FFmpeg，适合快速无损处理，但产品形态更偏 GUI</td>
+<td align="left">优先复用其思路，实际自动化可直接用 FFmpeg</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>HandBrake / Shutter Encoder</strong></td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="center"><strong>6/10</strong></td>
+<td align="left">编码转换能力强，但 AI 改造空间有限</td>
+<td align="left">用作格式转换、压缩、交付规格统一</td>
+</tr>
+</tbody></table></div>
+<h3 id="不优先做-ai-coding-深改的强产品">不优先做 AI Coding 深改的强产品</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">工具</th>
+<th align="center">AI Coding 适配度</th>
+<th align="center">推荐指数</th>
+<th align="left">更适合的使用方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">剪映/CapCut</td>
+<td align="center">4/10</td>
+<td align="center">9/10</td>
+<td align="left">直接作为消费级/运营级 AI 剪辑工具使用</td>
+</tr>
+<tr>
+<td align="left">Descript</td>
+<td align="center">5/10</td>
+<td align="center">8.5/10</td>
+<td align="left">适合口播、播客、文本编辑视频，不适合深度源码改造</td>
+</tr>
+<tr>
+<td align="left">Runway / Pika / 可灵 / 即梦</td>
+<td align="center">4/10</td>
+<td align="center">8/10</td>
+<td align="left">作为生成素材或创意特效上游，不作为本地自动化核心</td>
+</tr>
+<tr>
+<td align="left">DaVinci Resolve</td>
+<td align="center">5.5/10</td>
+<td align="center">8/10</td>
+<td align="left">专业后期与调色强，但 AI coding 改造门槛高</td>
+</tr>
+<tr>
+<td align="left">Topaz Video AI</td>
+<td align="center">4.5/10</td>
+<td align="center">7/10</td>
+<td align="left">画质增强效果强，适合人工或半自动批处理</td>
+</tr>
+</tbody></table></div>
+<p><strong>结论</strong>：如果目标是让 AI coding 工具真正参与开发，优先从 <strong>FFmpeg、AutoCut、MoneyPrinterTurbo、FunClip、Video-subtitle-master</strong> 入手；如果目标只是快速出片，剪映、Descript、Runway 这类成熟产品仍然更直接。</p>
+<hr>
+<h2 id="分项链接与备忘">分项链接与备忘</h2>
+<h3 id="开源项目-github可定制与二次开发">开源项目 / GitHub（可定制与二次开发）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="center">Star 数（参考）</th>
+<th align="left">技术栈</th>
+<th align="left">许可证</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">MoneyPrinterTurbo</td>
+<td align="left"><a href="https://github.com/harry0703/MoneyPrinterTurbo" target="_blank" rel="noopener noreferrer">https://github.com/harry0703/MoneyPrinterTurbo</a></td>
+<td align="center">53k+</td>
+<td align="left">Python, MoviePy</td>
+<td align="left">MIT</td>
+</tr>
+<tr>
+<td align="left">AutoCut</td>
+<td align="left"><a href="https://github.com/mli/autocut" target="_blank" rel="noopener noreferrer">https://github.com/mli/autocut</a></td>
+<td align="center">8k+</td>
+<td align="left">Python, Whisper</td>
+<td align="left">Apache-2.0</td>
+</tr>
+<tr>
+<td align="left">FunClip</td>
+<td align="left"><a href="https://github.com/alibaba-damo-academy/FunClip" target="_blank" rel="noopener noreferrer">https://github.com/alibaba-damo-academy/FunClip</a></td>
+<td align="center">3k+</td>
+<td align="left">Python, FunASR</td>
+<td align="left">Apache-2.0</td>
+</tr>
+<tr>
+<td align="left">Video-subtitle-master</td>
+<td align="left"><a href="https://github.com/buxuku/video-subtitle-master" target="_blank" rel="noopener noreferrer">https://github.com/buxuku/video-subtitle-master</a></td>
+<td align="center">2k+</td>
+<td align="left">Node.js, Whisper</td>
+<td align="left">MIT</td>
+</tr>
+<tr>
+<td align="left">Video2X</td>
+<td align="left"><a href="https://github.com/k4yt3x/video2x" target="_blank" rel="noopener noreferrer">https://github.com/k4yt3x/video2x</a></td>
+<td align="center">12k+</td>
+<td align="left">Python, waifu2x</td>
+<td align="left">GPL-3.0</td>
+</tr>
+<tr>
+<td align="left">FaceFusion</td>
+<td align="left"><a href="https://github.com/facefusion/facefusion" target="_blank" rel="noopener noreferrer">https://github.com/facefusion/facefusion</a></td>
+<td align="center">15k+</td>
+<td align="left">Python, ONNX</td>
+<td align="left">AGPL-3.0</td>
+</tr>
+<tr>
+<td align="left">Roop</td>
+<td align="left"><a href="https://github.com/s0md3v/roop" target="_blank" rel="noopener noreferrer">https://github.com/s0md3v/roop</a></td>
+<td align="center">18k+</td>
+<td align="left">Python, InsightFace</td>
+<td align="left">GPL-3.0</td>
+</tr>
+<tr>
+<td align="left">Video-subtitle-remover</td>
+<td align="left"><a href="https://github.com/YaoFANGUK/video-subtitle-remover" target="_blank" rel="noopener noreferrer">https://github.com/YaoFANGUK/video-subtitle-remover</a></td>
+<td align="center">4k+</td>
+<td align="left">Python, OpenCV</td>
+<td align="left">MIT</td>
+</tr>
+<tr>
+<td align="left">OpenShot</td>
+<td align="left"><a href="https://github.com/OpenShot/openshot-qt" target="_blank" rel="noopener noreferrer">https://github.com/OpenShot/openshot-qt</a></td>
+<td align="center">4k+</td>
+<td align="left">Python, Qt</td>
+<td align="left">GPL-3.0</td>
+</tr>
+<tr>
+<td align="left">LosslessCut</td>
+<td align="left"><a href="https://github.com/mifi/lossless-cut" target="_blank" rel="noopener noreferrer">https://github.com/mifi/lossless-cut</a></td>
+<td align="center">25k+</td>
+<td align="left">Electron, FFmpeg</td>
+<td align="left">GPL-2.0</td>
+</tr>
+<tr>
+<td align="left">FFmpeg</td>
+<td align="left"><a href="https://github.com/FFmpeg/FFmpeg" target="_blank" rel="noopener noreferrer">https://github.com/FFmpeg/FFmpeg</a></td>
+<td align="center">40k+</td>
+<td align="left">C</td>
+<td align="left">LGPL/GPL</td>
+</tr>
+<tr>
+<td align="left">Kdenlive</td>
+<td align="left"><a href="https://github.com/KDE/kdenlive" target="_blank" rel="noopener noreferrer">https://github.com/KDE/kdenlive</a></td>
+<td align="center">1k+</td>
+<td align="left">C++, Qt</td>
+<td align="left">GPL-2.0+</td>
+</tr>
+<tr>
+<td align="left">Olive Video Editor</td>
+<td align="left"><a href="https://github.com/olive-editor/olive" target="_blank" rel="noopener noreferrer">https://github.com/olive-editor/olive</a></td>
+<td align="center">8k+</td>
+<td align="left">C++, Qt</td>
+<td align="left">GPL-3.0</td>
+</tr>
+<tr>
+<td align="left">Shotcut</td>
+<td align="left"><a href="https://github.com/mltframework/shotcut" target="_blank" rel="noopener noreferrer">https://github.com/mltframework/shotcut</a></td>
+<td align="center">1k+</td>
+<td align="left">C++, Qt</td>
+<td align="left">GPL-3.0</td>
+</tr>
+<tr>
+<td align="left">HandBrake</td>
+<td align="left"><a href="https://github.com/HandBrake/HandBrake" target="_blank" rel="noopener noreferrer">https://github.com/HandBrake/HandBrake</a></td>
+<td align="center">15k+</td>
+<td align="left">C</td>
+<td align="left">GPL-2.0</td>
+</tr>
+</tbody></table></div>
+<h3 id="在线工具-saas即开即玩">在线工具 / SaaS（即开即玩）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="left">核心功能</th>
+<th align="left">价格模式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Runway Gen-2/3</td>
+<td align="left"><a href="https://runwayml.com/" target="_blank" rel="noopener noreferrer">https://runwayml.com/</a></td>
+<td align="left">文本生成视频、视频编辑、绿幕抠像</td>
+<td align="left">付费订阅</td>
+</tr>
+<tr>
+<td align="left">Pika Labs</td>
+<td align="left"><a href="https://pika.art/" target="_blank" rel="noopener noreferrer">https://pika.art/</a></td>
+<td align="left">视频生成、风格转换、视频延长</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">可灵 AI</td>
+<td align="left"><a href="https://klingai.com/" target="_blank" rel="noopener noreferrer">https://klingai.com/</a></td>
+<td align="left">图生视频、视频生成、视频编辑</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">即梦 AI</td>
+<td align="left"><a href="https://jimeng.jianying.com/" target="_blank" rel="noopener noreferrer">https://jimeng.jianying.com/</a></td>
+<td align="left">视频生成、智能剪辑</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">Adobe Firefly Video</td>
+<td align="left"><a href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener noreferrer">https://www.adobe.com/products/firefly.html</a></td>
+<td align="left">AI 视频编辑与生成</td>
+<td align="left">付费订阅</td>
+</tr>
+<tr>
+<td align="left">来画</td>
+<td align="left"><a href="https://www.laihua.com/" target="_blank" rel="noopener noreferrer">https://www.laihua.com/</a></td>
+<td align="left">AI 动画视频、数字人</td>
+<td align="left">付费订阅</td>
+</tr>
+<tr>
+<td align="left">Sora</td>
+<td align="left"><a href="https://openai.com/sora" target="_blank" rel="noopener noreferrer">https://openai.com/sora</a></td>
+<td align="left">文本生成视频</td>
+<td align="left">待开放</td>
+</tr>
+<tr>
+<td align="left">Stable Video</td>
+<td align="left"><a href="https://www.stablevideo.com/" target="_blank" rel="noopener noreferrer">https://www.stablevideo.com/</a></td>
+<td align="left">视频生成</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">Luma Dream Machine</td>
+<td align="left"><a href="https://lumalabs.ai/dream-machine" target="_blank" rel="noopener noreferrer">https://lumalabs.ai/dream-machine</a></td>
+<td align="left">视频生成</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">Vidu</td>
+<td align="left"><a href="https://www.vidu.com/" target="_blank" rel="noopener noreferrer">https://www.vidu.com/</a></td>
+<td align="left">视频生成</td>
+<td align="left">待开放</td>
+</tr>
+</tbody></table></div>
+<h3 id="桌面软件winmaclinux">桌面软件（Win/Mac/Linux）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="left">核心功能</th>
+<th align="left">价格模式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">剪映/CapCut</td>
+<td align="left"><a href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">https://www.capcut.com/</a></td>
+<td align="left">AI 图文成片、智能字幕、一键成片</td>
+<td align="left">免费</td>
+</tr>
+<tr>
+<td align="left">度加剪辑</td>
+<td align="left"><a href="https://aigc.baidu.com/" target="_blank" rel="noopener noreferrer">https://aigc.baidu.com/</a></td>
+<td align="left">文字生成视频、智能素材匹配</td>
+<td align="left">免费</td>
+</tr>
+<tr>
+<td align="left">DaVinci Resolve</td>
+<td align="left"><a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener noreferrer">https://www.blackmagicdesign.com/products/davinciresolve</a></td>
+<td align="left">NeuralCut AI 剪辑、专业调色</td>
+<td align="left">免费+付费 Studio</td>
+</tr>
+<tr>
+<td align="left">Adobe Premiere Pro</td>
+<td align="left"><a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noopener noreferrer">https://www.adobe.com/products/premiere.html</a></td>
+<td align="left">专业剪辑、AI 功能增强</td>
+<td align="left">付费订阅</td>
+</tr>
+<tr>
+<td align="left">必剪</td>
+<td align="left"><a href="https://bcut.bilibili.cn/" target="_blank" rel="noopener noreferrer">https://bcut.bilibili.cn/</a></td>
+<td align="left">AI 绿幕抠像、鬼畜动画</td>
+<td align="left">免费</td>
+</tr>
+<tr>
+<td align="left">Topaz Video AI</td>
+<td align="left"><a href="https://www.topazlabs.com/topaz-video-ai" target="_blank" rel="noopener noreferrer">https://www.topazlabs.com/topaz-video-ai</a></td>
+<td align="left">视频增强、去模糊、慢动作</td>
+<td align="left">付费</td>
+</tr>
+<tr>
+<td align="left">万兴喵影 (Filmora)</td>
+<td align="left"><a href="https://filmora.wondershare.com/" target="_blank" rel="noopener noreferrer">https://filmora.wondershare.com/</a></td>
+<td align="left">AI 剪辑功能、适合新手</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">Descript</td>
+<td align="left"><a href="https://www.descript.com/" target="_blank" rel="noopener noreferrer">https://www.descript.com/</a></td>
+<td align="left">文本编辑视频、语音克隆</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">二剪助手</td>
+<td align="left">微信小程序</td>
+<td align="left">多视频混剪、批量组合</td>
+<td align="left">免费+付费</td>
+</tr>
+</tbody></table></div>
+<h3 id="移动端-appiosandroid">移动端 App（iOS/Android）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="left">核心功能</th>
+<th align="left">价格模式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">剪映/CapCut</td>
+<td align="left">App Store / 应用宝</td>
+<td align="left">AI 剪辑、图文成片、智能字幕</td>
+<td align="left">免费</td>
+</tr>
+<tr>
+<td align="left">度加剪辑</td>
+<td align="left">App Store / 应用宝</td>
+<td align="left">文字生成视频、AI 字幕</td>
+<td align="left">免费</td>
+</tr>
+<tr>
+<td align="left">必剪</td>
+<td align="left">App Store / 应用宝</td>
+<td align="left">AI 绿幕抠像、鬼畜动画</td>
+<td align="left">免费</td>
+</tr>
+<tr>
+<td align="left">快影</td>
+<td align="left">App Store / 应用宝</td>
+<td align="left">智能字幕、自动配乐</td>
+<td align="left">免费</td>
+</tr>
+<tr>
+<td align="left">可灵 AI</td>
+<td align="left">App Store / 应用宝</td>
+<td align="left">图生视频、视频编辑</td>
+<td align="left">免费+付费</td>
+</tr>
+<tr>
+<td align="left">即梦 AI</td>
+<td align="left">App Store / 应用宝</td>
+<td align="left">视频生成、智能剪辑</td>
+<td align="left">免费+付费</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="重点条目与本仓库主题直接相关的核心工具">重点条目：与本仓库主题直接相关的核心工具</h2>
+<h3 id="智能剪辑生成端到端自动化">智能剪辑生成（端到端自动化）</h3>
+<ul>
+<li><strong>MoneyPrinterTurbo</strong>：<a href="https://github.com/harry0703/MoneyPrinterTurbo" target="_blank" rel="noopener noreferrer">https://github.com/harry0703/MoneyPrinterTurbo</a> — 53k+ Stars，AI 一键生成高清短视频。输入标题即可自动生成脚本、配音、字幕和视频素材，矩阵号/批量生产神器。  </li>
+<li><strong>剪映/CapCut</strong>：<a href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">https://www.capcut.com/</a> — 字节出品，国内短视频生态标配。AI 图文成片功能强大，输入文案自动匹配素材、字幕、配音、配乐，完全免费。  </li>
+<li><strong>度加剪辑</strong>：<a href="https://aigc.baidu.com/" target="_blank" rel="noopener noreferrer">https://aigc.baidu.com/</a> — 百度出品，依托文心大模型，文字生成视频能力强，智能素材匹配精准。</li>
+</ul>
+<h3 id="剪辑辅助提效单点增强">剪辑辅助提效（单点增强）</h3>
+<ul>
+<li><strong>AutoCut</strong>：<a href="https://github.com/mli/autocut" target="_blank" rel="noopener noreferrer">https://github.com/mli/autocut</a> — 李沐出品，通过字幕自动剪辑。自动生成字幕 → 在文本编辑器选择保留句子 → 自动裁剪对应视频片段，无需使用视频编辑软件。  </li>
+<li><strong>FunClip</strong>：<a href="https://github.com/alibaba-damo-academy/FunClip" target="_blank" rel="noopener noreferrer">https://github.com/alibaba-damo-academy/FunClip</a> — 阿里巴巴达摩院开源，基于 FunASR 语音识别，支持视频剪辑与字幕生成一体化。  </li>
+<li><strong>Descript</strong>：<a href="https://www.descript.com/" target="_blank" rel="noopener noreferrer">https://www.descript.com/</a> — 文本编辑视频标杆。像编辑文档一样编辑视频，语音克隆 Overdub 功能可修改语音内容，播客/口播剪辑神器。  </li>
+<li><strong>Video-subtitle-master</strong>：<a href="https://github.com/buxuku/video-subtitle-master" target="_blank" rel="noopener noreferrer">https://github.com/buxuku/video-subtitle-master</a> — 批量字幕生成+AI 翻译，基于 Whisper.cpp，GUI 操作便捷，支持多种翻译服务。</li>
+</ul>
+<h3 id="画质增强与修复">画质增强与修复</h3>
+<ul>
+<li><strong>Video2X</strong>：<a href="https://github.com/k4yt3x/video2x" target="_blank" rel="noopener noreferrer">https://github.com/k4yt3x/video2x</a> — AI 视频超分辨率增强，2024 升级版带来更智能的模型选择、提升 40% 处理速度、全新批量处理架构。  </li>
+<li><strong>DaVinci Resolve</strong>：<a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener noreferrer">https://www.blackmagicdesign.com/products/davinciresolve</a> — 专业级免费剪辑软件，NeuralCut AI 剪辑强大，调色行业标杆，支持 8K/HDR。</li>
+</ul>
+<h3 id="ai-特效与合成">AI 特效与合成</h3>
+<ul>
+<li><strong>FaceFusion</strong>：<a href="https://github.com/facefusion/facefusion" target="_blank" rel="noopener noreferrer">https://github.com/facefusion/facefusion</a> — AI 换脸+人脸增强，效果惊艳，支持图片/视频换脸，人脸改善功能强大。  </li>
+<li><strong>Roop</strong>：<a href="https://github.com/s0md3v/roop" target="_blank" rel="noopener noreferrer">https://github.com/s0md3v/roop</a> — 单图换脸工具，只需一张目标人脸图片即可完成视频换脸，操作简单效果自然。  </li>
+<li><strong>Runway Gen-2/3</strong>：<a href="https://runwayml.com/" target="_blank" rel="noopener noreferrer">https://runwayml.com/</a> — AI 视频生成与编辑标杆，文本生成视频、绿幕抠像、视频延长等功能领先业界。</li>
+</ul>
+<hr>
+<h2 id="扩展条目补充说明为何入选">扩展条目补充说明（为何入选）</h2>
+<ul>
+<li><strong>Pika Labs / 可灵 AI / 即梦 AI</strong>：视频生成与编辑工具，与 Runway 形成竞品关系，代表不同技术路线（Pika 侧重创意特效，可灵/即梦侧重国产替代与生态联动）。  </li>
+<li><strong>OpenShot / Kdenlive / Olive / Shotcut</strong>：开源视频编辑器，功能全面，适合希望从「剪辑用户」进阶到「剪辑开发者」的技术探索者。  </li>
+<li><strong>LosslessCut / FFmpeg / HandBrake</strong>：视频处理基础设施，批量处理、格式转换、无损剪辑的必备工具。  </li>
+<li><strong>Adobe Premiere Pro / Firefly Video</strong>：行业标准工具，AI 功能逐步增强，作为能力边界参考。  </li>
+<li><strong>Sora / Stable Video / Luma / Vidu / 清影</strong>：视频生成大模型，代表 AI 视频技术的最前沿，目前主要面向生成而非剪辑，但技术演进值得关注。</li>
+</ul>
+<hr>
+<h2 id="使用建议">使用建议</h2>
+<h3 id="按场景选择工具">按场景选择工具</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">场景</th>
+<th align="left">推荐工具组合</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>生活 Vlog 快速出片</strong></td>
+<td align="left">剪映 AI（图文成片）+ AutoCut（精剪）</td>
+</tr>
+<tr>
+<td align="left"><strong>短视频矩阵批量生产</strong></td>
+<td align="left">MoneyPrinterTurbo（生成）+ 二剪助手（混剪）</td>
+</tr>
+<tr>
+<td align="left"><strong>知识类/口播内容</strong></td>
+<td align="left">Descript（文本剪辑）+ Video-subtitle-master（字幕）</td>
+</tr>
+<tr>
+<td align="left"><strong>影视后期/画质修复</strong></td>
+<td align="left">DaVinci Resolve（剪辑调色）+ Video2X（画质增强）</td>
+</tr>
+<tr>
+<td align="left"><strong>创意特效/换脸</strong></td>
+<td align="left">FaceFusion/Roop（换脸）+ Runway（特效合成）</td>
+</tr>
+</tbody></table></div>
+<h3 id="学习路径建议">学习路径建议</h3>
+<ol>
+<li><strong>入门阶段</strong>：深度使用剪映 AI 功能，熟悉 AI 剪辑的基本范式</li>
+<li><strong>进阶阶段</strong>：尝试 AutoCut/FunClip，体验字幕驱动剪辑的工作流</li>
+<li><strong>批量阶段</strong>：探索 MoneyPrinterTurbo，理解自动化内容生产</li>
+<li><strong>专业阶段</strong>：学习 DaVinci Resolve + Video2X，掌握专业级后期流程</li>
+<li><strong>定制阶段</strong>：研究开源项目源码，根据需求二次开发</li>
+</ol>
+<hr>
+<h2 id="与开源生态的关系">与开源生态的关系</h2>
+<ul>
+<li>本文件位于 <strong><code>awesome-ai-video-editing/相关性资源集/</code></strong>，作为项目文档的一部分，与 README.md 形成互补。  </li>
+<li>README.md 侧重「快速上手与场景推荐」，本文档侧重「系统性整理与深度对比」。  </li>
+<li>开源项目条目均附 GitHub 链接与许可证信息，便于技术评估与合规使用。</li>
+</ul>
+<hr>
+<p><em>整理说明：基于公开网络检索、GitHub 趋势、领域常识汇编；链接与产品形态可能随时间变更，请以各项目官方页面为准。</em><br><em>最后更新：2025 年 1 月</em></p>
+
+        <footer>
+          <p>本页文字来自仓库 Markdown，由发布流程原样转成网页。<a href="https://github.com/11010tianyi/awesome-ai-video-editing">awesome-ai-video-editing</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

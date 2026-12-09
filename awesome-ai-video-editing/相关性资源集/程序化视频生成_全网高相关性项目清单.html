@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>程序化视频生成（代码/数据驱动）— 全网高相关性项目集合 · Awesome AI Video Editing</title>
+  <meta name="description" content="从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <header class="sidebar">
+      <a class="brand" href="../index.html">Awesome AI Video Editing</a>
+      <p class="tagline">从「AI 剪辑提效」到「程序化视频生成」，双轨并行的视频生产力工具全景图谱</p>
+      <nav aria-label="目录">
+        <p class="nav-label">项目总览</p>
+        <a href="../index.html">Awesome AI Video Editing</a>
+        <p class="nav-label">学习文档</p>
+        <a href="../docs/AI电影短剧制作学习文档.html">AI 电影与短剧制作学习文档（初稿）</a>
+        <p class="nav-label">相关性资源集</p>
+        <a href="AI剪辑提效_全网高相关性项目清单.html">AI 剪辑提效— 全网高相关性项目集合</a>
+        <a href="程序化视频生成_全网高相关性项目清单.html" aria-current="page">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</a>
+        <a href="AI剪辑提效vs程序化视频生成.html">完整对比分析</a>
+        <p class="nav-label">可运行示例</p>
+        <a href="../demo/remotion/README.html">Remotion 程序化视频 Demo</a>
+        <a href="../demo/remotion/最小知识集学习手册.html">Remotion 程序化视频 — 最小知识集学习手册</a>
+        <a href="../demo/hyperframes/README.html">HyperFrames Demo</a>
+        <a href="../demo/hyperframes/最小知识集学习手册.html">HyperFrames 最小知识集学习手册</a>
+      </nav>
+    </header>
+    <div class="sheet">
+      <main id="content">
+        <p class="source">原文 <a href="https://github.com/11010tianyi/awesome-ai-video-editing/blob/main/%E7%9B%B8%E5%85%B3%E6%80%A7%E8%B5%84%E6%BA%90%E9%9B%86/%E7%A8%8B%E5%BA%8F%E5%8C%96%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90_%E5%85%A8%E7%BD%91%E9%AB%98%E7%9B%B8%E5%85%B3%E6%80%A7%E9%A1%B9%E7%9B%AE%E6%B8%85%E5%8D%95.md">相关性资源集/程序化视频生成_全网高相关性项目清单.md</a></p>
+<h1 id="程序化视频生成代码数据驱动-全网高相关性项目集合">程序化视频生成（代码/数据驱动）— 全网高相关性项目集合</h1>
+<blockquote>
+<p><strong>说明</strong>：本文档以「AI 剪辑提效 vs 程序化视频生成」对比结论为锚点，单独整理 <strong>程序化视频生成</strong> 赛道的高相关工具。这里的核心对象不是「已有素材的时间轴剪辑」，而是用 <strong>代码、数据、JSON、HTML/CSS/Canvas、React 组件、动画状态机或 API 模板</strong> 直接生成视频帧与成片。
+<strong>排序规则</strong>：按 <strong>与程序化视频生成主题的相关性得分（10 分制，高→低）</strong> 降序排列；同分大致按「开源代码框架 → AI/Agent 辅助 → 设计侧动效 → API/SaaS → 底层基础设施」分组。</p>
+<p><strong>状态（2026-11-11）</strong>：下表、Star 参考时间和文末「最后更新」仍是 2026 年 6 月 1 日，本次没有重查。README 另有 OrkasVideoStudio 条目（2026-07-30 写入）。仓库内可运行示例：<a href="../demo/remotion/README.html">demo/remotion</a>、<a href="../demo/hyperframes/README.html">demo/hyperframes</a>。电影级短剧入门（用提示词和参考图出镜头，不是写视频代码）见 <a href="../docs/AI电影短剧制作学习文档.html">AI电影短剧制作学习文档</a>。</p>
+</blockquote>
+<p><strong>相关性打分维度（综合）</strong></p>
+<ol>
+<li>是否直接解决 <strong>代码/数据驱动视频生成</strong> 核心问题；</li>
+<li>是否具备稳定的 <strong>渲染、导出、批量生成、服务端自动化</strong> 能力；</li>
+<li>是否适合 <strong>AI Agent/脚本自动生成视频代码或模板</strong>；</li>
+<li>是否能接入工程化工作流（React/TypeScript/Python/API/CI/云渲染等）；</li>
+<li>社区活跃度、生态成熟度、文档质量与 GitHub Star 数（开源项目）。</li>
+</ol>
+<hr>
+<h2 id="相关性排序总表含链接直达">相关性排序总表（含链接直达）</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="center">排序</th>
+<th align="center">相关性</th>
+<th align="left">名称</th>
+<th align="left">类型</th>
+<th align="left">链接直达</th>
+<th align="left">一句话定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">1</td>
+<td align="center"><strong>10/10</strong></td>
+<td align="left"><strong>Remotion</strong></td>
+<td align="left">开源+云渲染</td>
+<td align="left"><a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer">https://github.com/remotion-dev/remotion</a></td>
+<td align="left">用 React 写视频，程序化视频生成最成熟标杆，支持 Lambda 云渲染</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center"><strong>10/10</strong></td>
+<td align="left"><strong>Motion Canvas</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/motion-canvas/motion-canvas" target="_blank" rel="noopener noreferrer">https://github.com/motion-canvas/motion-canvas</a></td>
+<td align="left">TypeScript + Canvas 动画引擎，适合技术动画、可视化讲解、工程演示</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="left"><strong>Revideo</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/midrender/revideo" target="_blank" rel="noopener noreferrer">https://github.com/midrender/revideo</a></td>
+<td align="left">面向自动化与服务端批量渲染的视频代码框架，适合规模化生成</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left"><strong>Hyperframes</strong></td>
+<td align="left">开源+AI 辅助</td>
+<td align="left"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">https://github.com/heygen-com/hyperframes</a></td>
+<td align="left">写 HTML、渲染视频，定位 Agent 友好的 AI 视频代码生成框架</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left"><strong>Rive</strong></td>
+<td align="left">设计工具+运行时</td>
+<td align="left"><a href="https://rive.app/" target="_blank" rel="noopener noreferrer">https://rive.app/</a></td>
+<td align="left">交互式矢量动画工具，偏设计侧，可导出/录制为视频动效资产</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left"><strong>Lottie / LottieFiles</strong></td>
+<td align="left">动效格式+SaaS</td>
+<td align="left"><a href="https://lottiefiles.com/" target="_blank" rel="noopener noreferrer">https://lottiefiles.com/</a></td>
+<td align="left">JSON 动画转 Web/App/视频，轻量程序化内容与模板化动效方案</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left"><strong>Manim Community</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/ManimCommunity/manim" target="_blank" rel="noopener noreferrer">https://github.com/ManimCommunity/manim</a></td>
+<td align="left">Python 数学/技术动画框架，适合公式、图形、算法讲解视频</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left"><strong>Blender Python</strong></td>
+<td align="left">开源桌面+脚本</td>
+<td align="left"><a href="https://www.blender.org/" target="_blank" rel="noopener noreferrer">https://www.blender.org/</a></td>
+<td align="left">用 Python 控制 3D 场景、镜头、材质与渲染，适合复杂 3D 程序化视频</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left"><strong>Theatre.js</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/theatre-js/theatre" target="_blank" rel="noopener noreferrer">https://github.com/theatre-js/theatre</a></td>
+<td align="left">Web 端 motion design editor，可给 Three.js/React 场景做关键帧编排</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left"><strong>GSAP</strong></td>
+<td align="left">开源/商业友好</td>
+<td align="left"><a href="https://github.com/greensock/GSAP" target="_blank" rel="noopener noreferrer">https://github.com/greensock/GSAP</a></td>
+<td align="left">Web 动画事实标准之一，可配合截图/录屏/渲染管线生成短视频</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left"><strong>Three.js / React Three Fiber</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/mrdoob/three.js" target="_blank" rel="noopener noreferrer">https://github.com/mrdoob/three.js</a></td>
+<td align="left">程序化 3D 场景生成核心生态，可与 Remotion/Playwright/FFmpeg 组合出片</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left"><strong>PixiJS</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/pixijs/pixijs" target="_blank" rel="noopener noreferrer">https://github.com/pixijs/pixijs</a></td>
+<td align="left">高性能 2D WebGL 渲染器，适合游戏化、粒子、动态图形类视频</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left"><strong>MoviePy</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/Zulko/moviepy" target="_blank" rel="noopener noreferrer">https://github.com/Zulko/moviepy</a></td>
+<td align="left">Python 视频合成与剪辑库，适合脚本化拼接、字幕、转场与批量生成</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left"><strong>FFmpeg</strong></td>
+<td align="left">开源基础设施</td>
+<td align="left"><a href="https://ffmpeg.org/" target="_blank" rel="noopener noreferrer">https://ffmpeg.org/</a></td>
+<td align="left">程序化视频生成的底层编码、转码、拼接、抽帧、封装基础设施</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left"><strong>Shotstack</strong></td>
+<td align="left">视频 API</td>
+<td align="left"><a href="https://shotstack.io/" target="_blank" rel="noopener noreferrer">https://shotstack.io/</a></td>
+<td align="left">基于 JSON 时间轴的云端视频编辑与批量渲染 API</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left"><strong>Creatomate</strong></td>
+<td align="left">视频 API+模板</td>
+<td align="left"><a href="https://creatomate.com/" target="_blank" rel="noopener noreferrer">https://creatomate.com/</a></td>
+<td align="left">模板化批量生成视频，适合营销素材、个性化广告、社媒自动化</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left"><strong>JSON2Video</strong></td>
+<td align="left">视频 API</td>
+<td align="left"><a href="https://json2video.com/" target="_blank" rel="noopener noreferrer">https://json2video.com/</a></td>
+<td align="left">用 JSON 描述场景并生成视频，适合低代码批量出片</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>Bannerbear</strong></td>
+<td align="left">图像/视频 API</td>
+<td align="left"><a href="https://www.bannerbear.com/" target="_blank" rel="noopener noreferrer">https://www.bannerbear.com/</a></td>
+<td align="left">模板化生成图片与视频，适合社媒运营和数据驱动批量内容</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>Fabric.js</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/fabricjs/fabric.js" target="_blank" rel="noopener noreferrer">https://github.com/fabricjs/fabric.js</a></td>
+<td align="left">Canvas 对象模型与 SVG/Canvas 转换，适合自研轻量编辑器或模板引擎</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>Konva</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/konvajs/konva" target="_blank" rel="noopener noreferrer">https://github.com/konvajs/konva</a></td>
+<td align="left">2D Canvas 场景图框架，适合搭建可视化视频模板编辑器</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>p5.js</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/processing/p5.js" target="_blank" rel="noopener noreferrer">https://github.com/processing/p5.js</a></td>
+<td align="left">创意编程入门生态，适合生成艺术、音乐可视化、教学类短视频</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="left"><strong>ffmpeg.wasm</strong></td>
+<td align="left">开源</td>
+<td align="left"><a href="https://github.com/ffmpegwasm/ffmpeg.wasm" target="_blank" rel="noopener noreferrer">https://github.com/ffmpegwasm/ffmpeg.wasm</a></td>
+<td align="left">浏览器端 FFmpeg，适合本地 Web 工具中的轻量视频导出与转码</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="center"><strong>6/10</strong></td>
+<td align="left"><strong>SVGator</strong></td>
+<td align="left">在线工具</td>
+<td align="left"><a href="https://www.svgator.com/" target="_blank" rel="noopener noreferrer">https://www.svgator.com/</a></td>
+<td align="left">SVG 动画制作与导出工具，适合轻量矢量动效转视频</td>
+</tr>
+<tr>
+<td align="center">24</td>
+<td align="center"><strong>6/10</strong></td>
+<td align="left"><strong>After Effects Scripting + Bodymovin</strong></td>
+<td align="left">桌面+插件</td>
+<td align="left"><a href="https://github.com/airbnb/lottie-web" target="_blank" rel="noopener noreferrer">https://github.com/airbnb/lottie-web</a></td>
+<td align="left">设计师侧生成 Lottie/JSON 动效，再接入程序化渲染链路</td>
+</tr>
+<tr>
+<td align="center">25</td>
+<td align="center"><strong>5.5/10</strong></td>
+<td align="left"><strong>Runway / Pika / 可灵 / Sora / Vidu</strong></td>
+<td align="left">AI 视频生成</td>
+<td align="left"><a href="https://runwayml.com/" target="_blank" rel="noopener noreferrer">https://runwayml.com/</a></td>
+<td align="left">更偏文生/图生视频模型，不是核心程序化框架，但可作为素材生成上游</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="ai-coding-适配度与推荐指数">AI Coding 适配度与推荐指数</h2>
+<blockquote>
+<p><strong>AI Coding 适配度</strong>：衡量工具是否适合被 Codex / Cursor / Claude Code 等 AI coding 工具直接生成代码、修改模板、调试渲染、接入数据源和封装自动化流程。<br><strong>推荐指数</strong>：在「程序化视频生成」赛道下，综合代码可控性、产出质量、生态成熟度、批量生成能力和生产落地成本后的优先级。</p>
+</blockquote>
+<h3 id="ai-coding-适配度高的优先尝试清单">AI Coding 适配度高的优先尝试清单</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="center">优先级</th>
+<th align="left">工具</th>
+<th align="center">AI Coding 适配度</th>
+<th align="center">推荐指数</th>
+<th align="left">为什么适合 AI Coding</th>
+<th align="left">建议切入方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">P0</td>
+<td align="left"><strong>Remotion</strong></td>
+<td align="center"><strong>10/10</strong></td>
+<td align="center"><strong>10/10</strong></td>
+<td align="left">React/TypeScript 结构清晰，AI 容易生成组件、动画和数据模板</td>
+<td align="left">从数据驱动短视频模板、图表视频、产品演示开始</td>
+</tr>
+<tr>
+<td align="center">P0</td>
+<td align="left"><strong>Motion Canvas</strong></td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="left">TypeScript 动画语义强，适合 AI 生成技术动画和讲解镜头</td>
+<td align="left">从架构图、算法过程、课程动画样片开始</td>
+</tr>
+<tr>
+<td align="center">P0</td>
+<td align="left"><strong>Hyperframes</strong></td>
+<td align="center"><strong>10/10</strong></td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="left">明确面向 Agent，用 HTML/CSS 描述视频，降低代码生成门槛</td>
+<td align="left">用 LLM 生成 HTML 视频片段，再验证渲染稳定性</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>Revideo</strong></td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="left">服务端/批量渲染定位清楚，适合接入后端任务队列</td>
+<td align="left">做参数化短视频、批量广告、自动化运营素材</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>Manim Community</strong></td>
+<td align="center"><strong>9.5/10</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="left">Python API 明确，AI 很适合生成公式、图形和动画脚本</td>
+<td align="left">做数学、算法、知识科普类解释动画</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>FFmpeg</strong></td>
+<td align="center"><strong>10/10</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="left">最稳的视频后处理底座，AI 可生成可靠命令和脚本</td>
+<td align="left">负责编码、拼接、抽帧、转码、封装、字幕烧录</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>MoviePy</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left">Python 脚本化合成简单直接，适合快速拼装 MVP</td>
+<td align="left">做字幕、转场、图片序列、音视频合成原型</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left"><strong>Three.js / React Three Fiber</strong></td>
+<td align="center"><strong>9/10</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left">AI 能生成 3D 场景代码，适合与 Remotion 或录屏管线组合</td>
+<td align="left">做产品 3D 展示、粒子、空间数据可视化</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>Blender Python</strong></td>
+<td align="center"><strong>8.5/10</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left">Python 可控性强，但渲染与资产管理复杂度更高</td>
+<td align="left">做 3D 镜头脚本、批量模型展示、材质/相机自动化</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>Lottie / LottieFiles</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="left">JSON 动效适合被 AI 修改颜色、文案、节奏和组合方式</td>
+<td align="left">用作片头、贴纸、品牌动效、模板组件</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>GSAP / Theatre.js</strong></td>
+<td align="center"><strong>8/10</strong></td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="left">Web 动画代码友好，但导出视频需额外渲染管线</td>
+<td align="left">做 Web 动效原型，再接 Remotion/Playwright/FFmpeg</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>Rive</strong></td>
+<td align="center"><strong>6.5/10</strong></td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left">动效质量高，但核心编辑更偏设计工具，不是纯代码优先</td>
+<td align="left">作为角色、状态机、UI 动效资产接入视频模板</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left"><strong>Shotstack / Creatomate / JSON2Video</strong></td>
+<td align="center"><strong>7.5/10</strong></td>
+<td align="center"><strong>7/10</strong></td>
+<td align="left">API/JSON 模板适合自动化，但受平台能力和费用限制</td>
+<td align="left">做营销模板、个性化批量生成、低代码视频 API 验证</td>
+</tr>
+</tbody></table></div>
+<h3 id="ai-coding-选型优先级">AI Coding 选型优先级</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">目标</th>
+<th align="left">第一选择</th>
+<th align="left">备选</th>
+<th align="left">原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>让 AI 直接写视频代码</strong></td>
+<td align="left">Remotion</td>
+<td align="left">Hyperframes</td>
+<td align="left">React/HTML 结构最容易被 AI 生成和迭代</td>
+</tr>
+<tr>
+<td align="left"><strong>做技术动画</strong></td>
+<td align="left">Motion Canvas</td>
+<td align="left">Manim</td>
+<td align="left">动画语义强，镜头和时间控制清晰</td>
+</tr>
+<tr>
+<td align="left"><strong>做服务端批量生成</strong></td>
+<td align="left">Revideo</td>
+<td align="left">Remotion + 队列系统</td>
+<td align="left">更贴近后端自动化与批处理</td>
+</tr>
+<tr>
+<td align="left"><strong>做数学/算法解释视频</strong></td>
+<td align="left">Manim</td>
+<td align="left">Motion Canvas</td>
+<td align="left">Python 图形与公式表达稳定</td>
+</tr>
+<tr>
+<td align="left"><strong>做最终编码与交付</strong></td>
+<td align="left">FFmpeg</td>
+<td align="left">MoviePy</td>
+<td align="left">工业级底层能力，适合封装为自动化节点</td>
+</tr>
+<tr>
+<td align="left"><strong>做设计动效资产</strong></td>
+<td align="left">LottieFiles</td>
+<td align="left">Rive</td>
+<td align="left">更适合作为模板组件，而不是完整生成框架</td>
+</tr>
+</tbody></table></div>
+<p><strong>结论</strong>：这个赛道整体比传统 AI 剪辑工具更适合 AI coding。最值得优先实测的是 <strong>Remotion、Motion Canvas、Hyperframes、Revideo、Manim、FFmpeg</strong>；其中 Remotion 是默认首选，Hyperframes 是最贴近 Agent 化视频生成的新方向。</p>
+<hr>
+<h2 id="分项链接与备忘">分项链接与备忘</h2>
+<h3 id="第一梯队代码生成视频核心框架强烈推荐">第一梯队：代码生成视频核心框架（强烈推荐）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="center">Star 数（参考）</th>
+<th align="left">技术栈</th>
+<th align="left">许可证/商业注意点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Remotion</td>
+<td align="left"><a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer">https://github.com/remotion-dev/remotion</a></td>
+<td align="center">48k+</td>
+<td align="left">TypeScript, React, FFmpeg</td>
+<td align="left">Remotion License；个人/小公司友好，大公司商业使用需看官方条款</td>
+</tr>
+<tr>
+<td align="left">Motion Canvas</td>
+<td align="left"><a href="https://github.com/motion-canvas/motion-canvas" target="_blank" rel="noopener noreferrer">https://github.com/motion-canvas/motion-canvas</a></td>
+<td align="center">18k+</td>
+<td align="left">TypeScript, Canvas</td>
+<td align="left">MIT</td>
+</tr>
+<tr>
+<td align="left">Revideo</td>
+<td align="left"><a href="https://github.com/midrender/revideo" target="_blank" rel="noopener noreferrer">https://github.com/midrender/revideo</a></td>
+<td align="center">3.8k+</td>
+<td align="left">TypeScript</td>
+<td align="left">MIT</td>
+</tr>
+</tbody></table></div>
+<h3 id="第二梯队ai-辅助程序化动效与轻量方案值得关注">第二梯队：AI 辅助、程序化动效与轻量方案（值得关注）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="center">Star 数（参考）</th>
+<th align="left">技术栈/形态</th>
+<th align="left">适用位置</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Hyperframes</td>
+<td align="left"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">https://github.com/heygen-com/hyperframes</a></td>
+<td align="center">23k+</td>
+<td align="left">TypeScript, HTML/CSS</td>
+<td align="left">AI Agent 生成 HTML 视频代码，降低 Remotion 类工具门槛</td>
+</tr>
+<tr>
+<td align="left">Rive</td>
+<td align="left"><a href="https://rive.app/" target="_blank" rel="noopener noreferrer">https://rive.app/</a></td>
+<td align="center">运行时 1k+</td>
+<td align="left">设计工具 + 多端 runtime</td>
+<td align="left">交互动画、产品动效、角色/状态机动画，可导出/录制为视频资产</td>
+</tr>
+<tr>
+<td align="left">LottieFiles</td>
+<td align="left"><a href="https://lottiefiles.com/" target="_blank" rel="noopener noreferrer">https://lottiefiles.com/</a></td>
+<td align="center">SaaS</td>
+<td align="left">JSON 动效平台</td>
+<td align="left">Lottie 预览、管理、导出、团队协作</td>
+</tr>
+<tr>
+<td align="left">lottie-web</td>
+<td align="left"><a href="https://github.com/airbnb/lottie-web" target="_blank" rel="noopener noreferrer">https://github.com/airbnb/lottie-web</a></td>
+<td align="center">31k+</td>
+<td align="left">JavaScript</td>
+<td align="left">Web/App 渲染 After Effects 导出的 JSON 动画</td>
+</tr>
+<tr>
+<td align="left">Theatre.js</td>
+<td align="left"><a href="https://github.com/theatre-js/theatre" target="_blank" rel="noopener noreferrer">https://github.com/theatre-js/theatre</a></td>
+<td align="center">12k+</td>
+<td align="left">TypeScript</td>
+<td align="left">Web/Three.js 场景关键帧与 motion design</td>
+</tr>
+<tr>
+<td align="left">GSAP</td>
+<td align="left"><a href="https://github.com/greensock/GSAP" target="_blank" rel="noopener noreferrer">https://github.com/greensock/GSAP</a></td>
+<td align="center">25k+</td>
+<td align="left">JavaScript</td>
+<td align="left">Web 动画编排，可接入截图或渲染流水线</td>
+</tr>
+<tr>
+<td align="left">SVGator</td>
+<td align="left"><a href="https://www.svgator.com/" target="_blank" rel="noopener noreferrer">https://www.svgator.com/</a></td>
+<td align="center">SaaS</td>
+<td align="left">SVG 动画工具</td>
+<td align="left">矢量动画制作与视频/GIF 导出</td>
+</tr>
+</tbody></table></div>
+<h3 id="技术动画生成艺术与-3d-场景">技术动画、生成艺术与 3D 场景</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="center">Star 数（参考）</th>
+<th align="left">技术栈</th>
+<th align="left">适合场景</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Manim Community</td>
+<td align="left"><a href="https://github.com/ManimCommunity/manim" target="_blank" rel="noopener noreferrer">https://github.com/ManimCommunity/manim</a></td>
+<td align="center">38k+</td>
+<td align="left">Python</td>
+<td align="left">数学、公式、算法、技术讲解动画</td>
+</tr>
+<tr>
+<td align="left">3Blue1Brown Manim</td>
+<td align="left"><a href="https://github.com/3b1b/manim" target="_blank" rel="noopener noreferrer">https://github.com/3b1b/manim</a></td>
+<td align="center">87k+</td>
+<td align="left">Python</td>
+<td align="left">3Blue1Brown 风格解释性数学动画源码体系</td>
+</tr>
+<tr>
+<td align="left">Blender</td>
+<td align="left"><a href="https://www.blender.org/" target="_blank" rel="noopener noreferrer">https://www.blender.org/</a></td>
+<td align="center">开源桌面</td>
+<td align="left">Python, C/C++</td>
+<td align="left">3D 角色、产品、场景、物理模拟与镜头脚本</td>
+</tr>
+<tr>
+<td align="left">Three.js</td>
+<td align="left"><a href="https://github.com/mrdoob/three.js" target="_blank" rel="noopener noreferrer">https://github.com/mrdoob/three.js</a></td>
+<td align="center">112k+</td>
+<td align="left">JavaScript</td>
+<td align="left">Web 3D 场景、数据可视化、粒子与产品动画</td>
+</tr>
+<tr>
+<td align="left">React Three Fiber</td>
+<td align="left"><a href="https://github.com/pmndrs/react-three-fiber" target="_blank" rel="noopener noreferrer">https://github.com/pmndrs/react-three-fiber</a></td>
+<td align="center">30k+</td>
+<td align="left">TypeScript, React</td>
+<td align="left">React 化 Three.js 场景，适合与 Remotion 组合</td>
+</tr>
+<tr>
+<td align="left">PixiJS</td>
+<td align="left"><a href="https://github.com/pixijs/pixijs" target="_blank" rel="noopener noreferrer">https://github.com/pixijs/pixijs</a></td>
+<td align="center">47k+</td>
+<td align="left">TypeScript, WebGL</td>
+<td align="left">2D 游戏化、动态图形、粒子、UI 动画</td>
+</tr>
+<tr>
+<td align="left">p5.js</td>
+<td align="left"><a href="https://github.com/processing/p5.js" target="_blank" rel="noopener noreferrer">https://github.com/processing/p5.js</a></td>
+<td align="center">23k+</td>
+<td align="left">JavaScript</td>
+<td align="left">生成艺术、教学、音乐可视化</td>
+</tr>
+</tbody></table></div>
+<h3 id="api-saas模板化批量视频生成">API / SaaS：模板化批量视频生成</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="left">核心能力</th>
+<th align="left">价格模式</th>
+<th align="left">适合场景</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Shotstack</td>
+<td align="left"><a href="https://shotstack.io/" target="_blank" rel="noopener noreferrer">https://shotstack.io/</a></td>
+<td align="left">JSON 时间轴、云端渲染、视频编辑 API</td>
+<td align="left">免费额度+付费</td>
+<td align="left">程序化广告、自动化剪辑、批量出片</td>
+</tr>
+<tr>
+<td align="left">Creatomate</td>
+<td align="left"><a href="https://creatomate.com/" target="_blank" rel="noopener noreferrer">https://creatomate.com/</a></td>
+<td align="left">模板化视频与图片生成 API</td>
+<td align="left">免费试用+付费</td>
+<td align="left">个性化营销视频、社媒模板、数据驱动内容</td>
+</tr>
+<tr>
+<td align="left">JSON2Video</td>
+<td align="left"><a href="https://json2video.com/" target="_blank" rel="noopener noreferrer">https://json2video.com/</a></td>
+<td align="left">JSON 场景描述转视频</td>
+<td align="left">免费试用+付费</td>
+<td align="left">低代码视频生成、运营素材批量化</td>
+</tr>
+<tr>
+<td align="left">Bannerbear</td>
+<td align="left"><a href="https://www.bannerbear.com/" target="_blank" rel="noopener noreferrer">https://www.bannerbear.com/</a></td>
+<td align="left">图片/视频模板 API</td>
+<td align="left">付费</td>
+<td align="left">电商、社媒、自动化封面与短视频</td>
+</tr>
+<tr>
+<td align="left">Cloudinary Video</td>
+<td align="left"><a href="https://cloudinary.com/products/video_api" target="_blank" rel="noopener noreferrer">https://cloudinary.com/products/video_api</a></td>
+<td align="left">视频转码、变换、分发 API</td>
+<td align="left">免费额度+付费</td>
+<td align="left">媒体资产处理与交付，不是核心生成框架</td>
+</tr>
+</tbody></table></div>
+<h3 id="底层基础设施与自研工具组件">底层基础设施与自研工具组件</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">主要入口</th>
+<th align="center">Star 数（参考）</th>
+<th align="left">技术栈</th>
+<th align="left">适用位置</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">FFmpeg</td>
+<td align="left"><a href="https://ffmpeg.org/" target="_blank" rel="noopener noreferrer">https://ffmpeg.org/</a></td>
+<td align="center">40k+</td>
+<td align="left">C</td>
+<td align="left">编码、解码、转码、拼接、抽帧、封装</td>
+</tr>
+<tr>
+<td align="left">ffmpeg.wasm</td>
+<td align="left"><a href="https://github.com/ffmpegwasm/ffmpeg.wasm" target="_blank" rel="noopener noreferrer">https://github.com/ffmpegwasm/ffmpeg.wasm</a></td>
+<td align="center">17k+</td>
+<td align="left">C, WebAssembly</td>
+<td align="left">浏览器端转码、导出、本地处理</td>
+</tr>
+<tr>
+<td align="left">MoviePy</td>
+<td align="left"><a href="https://github.com/Zulko/moviepy" target="_blank" rel="noopener noreferrer">https://github.com/Zulko/moviepy</a></td>
+<td align="center">14k+</td>
+<td align="left">Python</td>
+<td align="left">批量拼接、字幕、转场、合成、脚本化剪辑</td>
+</tr>
+<tr>
+<td align="left">Fabric.js</td>
+<td align="left"><a href="https://github.com/fabricjs/fabric.js" target="_blank" rel="noopener noreferrer">https://github.com/fabricjs/fabric.js</a></td>
+<td align="center">31k+</td>
+<td align="left">TypeScript, Canvas</td>
+<td align="left">自研模板编辑器、Canvas 对象管理</td>
+</tr>
+<tr>
+<td align="left">Konva</td>
+<td align="left"><a href="https://github.com/konvajs/konva" target="_blank" rel="noopener noreferrer">https://github.com/konvajs/konva</a></td>
+<td align="center">14k+</td>
+<td align="left">TypeScript, Canvas</td>
+<td align="left">2D 场景图、拖拽编辑器、模板可视化</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="重点条目与程序化视频生成直接相关的核心工具">重点条目：与「程序化视频生成」直接相关的核心工具</h2>
+<h3 id="代码即视频frame-by-code">代码即视频（Frame by Code）</h3>
+<ul>
+<li><strong>Remotion</strong>：<a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer">https://github.com/remotion-dev/remotion</a> — 用 React 组件描述每一帧，适合数据可视化视频、产品演示、批量广告、开发者工具演示。优势是生态成熟、文档完整、React 开发者上手快，并且有官方 Lambda 云渲染路线。</li>
+<li><strong>Motion Canvas</strong>：<a href="https://github.com/motion-canvas/motion-canvas" target="_blank" rel="noopener noreferrer">https://github.com/motion-canvas/motion-canvas</a> — TypeScript 原生动画框架，表达力强，适合技术讲解动画、架构图演示、算法可视化。相比 Remotion，它更像「代码化动画导演工具」。</li>
+<li><strong>Revideo</strong>：<a href="https://github.com/midrender/revideo" target="_blank" rel="noopener noreferrer">https://github.com/midrender/revideo</a> — 面向自动化视频生成和服务端批量渲染的代码框架，适合把视频生成接进后端任务、模板系统或内容生产流水线。</li>
+</ul>
+<h3 id="aiagent-辅助生成视频代码">AI/Agent 辅助生成视频代码</h3>
+<ul>
+<li><strong>Hyperframes</strong>：<a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">https://github.com/heygen-com/hyperframes</a> — 口号是「Write HTML. Render video. Built for agents.」。它的价值不只是渲染，而是把视频生成输入降到 HTML/CSS/组件级，适合让 AI Agent 根据提示词生成可运行的视频代码。</li>
+<li><strong>Remotion + LLM</strong>：Remotion 本身不是 AI 工具，但 React/TS 代码结构非常适合被 LLM 生成、修改和重构。若目标是「AI 自动写视频模板」，Remotion 仍然是最稳的底座之一。</li>
+</ul>
+<h3 id="设计侧动效转程序化资产">设计侧动效转程序化资产</h3>
+<ul>
+<li><strong>Rive</strong>：<a href="https://rive.app/" target="_blank" rel="noopener noreferrer">https://rive.app/</a> — 偏设计师侧的交互式动画工具，核心强项是状态机、矢量动效与多端 runtime。它不是完整视频生成框架，但很适合给程序化视频提供角色、按钮、图标、状态动画等高质量动效资产。</li>
+<li><strong>Lottie / LottieFiles</strong>：<a href="https://lottiefiles.com/" target="_blank" rel="noopener noreferrer">https://lottiefiles.com/</a> — Lottie 是轻量 JSON 动画生态，LottieFiles 提供托管、预览、转换和协作。适合做片头、贴纸、解释性图形、品牌动效，再进入 Remotion/MoviePy/FFmpeg 管线合成。</li>
+</ul>
+<h3 id="技术动画与可视化">技术动画与可视化</h3>
+<ul>
+<li><strong>Manim Community</strong>：<a href="https://github.com/ManimCommunity/manim" target="_blank" rel="noopener noreferrer">https://github.com/ManimCommunity/manim</a> — Python 描述几何、公式、图形和动画，适合课程、知识科普、算法讲解。它的表达方式与视频剪辑软件完全不同，更接近「用代码写一段数学动画」。</li>
+<li><strong>Blender Python</strong>：<a href="https://www.blender.org/" target="_blank" rel="noopener noreferrer">https://www.blender.org/</a> — 如果视频里需要 3D 模型、相机路径、材质、粒子、物理模拟，Blender 的 Python API 是最强的开源路线之一。</li>
+<li><strong>Three.js / React Three Fiber / PixiJS</strong>：适合先在 Web 端构建实时动态图形，再通过 Remotion、Playwright 截帧或 FFmpeg 录制导出。</li>
+</ul>
+<hr>
+<h2 id="与-ai-剪辑提效清单的关系">与 AI 剪辑提效清单的关系</h2>
+<h3 id="本质区别">本质区别</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">维度</th>
+<th align="left">AI 剪辑提效</th>
+<th align="left">程序化视频生成</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">原料</td>
+<td align="left">已有视频、图片、音频、素材库</td>
+<td align="left">代码、数据、JSON、组件、模板、状态机</td>
+</tr>
+<tr>
+<td align="left">操作对象</td>
+<td align="left">时间轴、片段、字幕、素材</td>
+<td align="left">帧、组件、场景、动画函数、渲染任务</td>
+</tr>
+<tr>
+<td align="left">典型用户</td>
+<td align="left">剪辑师、短视频创作者、运营人员</td>
+<td align="left">开发者、技术内容创作者、自动化团队、设计工程师</td>
+</tr>
+<tr>
+<td align="left">输出逻辑</td>
+<td align="left">更快剪、修、拼、增强现有素材</td>
+<td align="left">从零生成、参数化生成、批量生成</td>
+</tr>
+<tr>
+<td align="left">代表工具</td>
+<td align="left">剪映、AutoCut、FunClip、Descript、Video2X</td>
+<td align="left">Remotion、Motion Canvas、Revideo、Hyperframes、Manim</td>
+</tr>
+</tbody></table></div>
+<h3 id="交界地带">交界地带</h3>
+<ul>
+<li><strong>FFmpeg</strong> 是两个赛道共同依赖的底层基础设施：AI 剪辑提效用它做转码、裁剪、压缩；程序化视频生成用它做最终编码、合成、封装。</li>
+<li><strong>MoviePy</strong> 处在中间层：既能脚本化剪辑已有素材，也能通过文本、图形、图片序列合成新视频。</li>
+<li><strong>Lottie/Rive</strong> 更像设计资产层：不直接等同于 Remotion 赛道，但可以进入程序化生成管线。</li>
+<li><strong>Runway/Pika/可灵/Sora/Vidu</strong> 属于「AI 生成视频模型」：它们生成素材的能力强，但不是代码/数据驱动的视频工程框架，因此相关性低于 Remotion 系工具。</li>
+</ul>
+<hr>
+<h2 id="使用建议">使用建议</h2>
+<h3 id="按场景选择工具">按场景选择工具</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="left">场景</th>
+<th align="left">推荐工具组合</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>React 开发者做数据视频/广告模板</strong></td>
+<td align="left">Remotion + FFmpeg + Lambda/队列渲染</td>
+</tr>
+<tr>
+<td align="left"><strong>技术动画、架构演示、算法讲解</strong></td>
+<td align="left">Motion Canvas 或 Manim Community</td>
+</tr>
+<tr>
+<td align="left"><strong>服务端批量生成短视频</strong></td>
+<td align="left">Revideo / Remotion + 队列系统 + 对象存储</td>
+</tr>
+<tr>
+<td align="left"><strong>AI Agent 自动写视频页面并导出</strong></td>
+<td align="left">Hyperframes + LLM + HTML/CSS 模板库</td>
+</tr>
+<tr>
+<td align="left"><strong>设计师动效接入工程管线</strong></td>
+<td align="left">Rive / LottieFiles + Remotion 或 Web runtime</td>
+</tr>
+<tr>
+<td align="left"><strong>营销素材模板化批量出片</strong></td>
+<td align="left">Creatomate / Shotstack / JSON2Video / Bannerbear</td>
+</tr>
+<tr>
+<td align="left"><strong>3D 产品演示或可视化视频</strong></td>
+<td align="left">Blender Python 或 Three.js + Remotion/FFmpeg</td>
+</tr>
+</tbody></table></div>
+<h3 id="学习路径建议">学习路径建议</h3>
+<ol>
+<li><strong>入门阶段</strong>：先试 Remotion，理解「React 组件 = 视频帧」的基本范式。</li>
+<li><strong>动画阶段</strong>：尝试 Motion Canvas，学习时间轴、插值、镜头、文字和图形动画。</li>
+<li><strong>批量阶段</strong>：用 JSON/CSV 数据驱动 Remotion 或 Revideo，生成一批参数化视频。</li>
+<li><strong>AI 阶段</strong>：让 LLM 生成 Remotion/Hyperframes 模板，再人工校验视觉与渲染结果。</li>
+<li><strong>生产阶段</strong>：接入队列、对象存储、FFmpeg 后处理、云渲染和失败重试。</li>
+</ol>
+<h3 id="实测优先级">实测优先级</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th align="center">优先级</th>
+<th align="left">工具</th>
+<th align="left">为什么先试</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">P0</td>
+<td align="left">Remotion</td>
+<td align="left">生态最成熟，文档最完整，最能代表这个赛道</td>
+</tr>
+<tr>
+<td align="center">P0</td>
+<td align="left">Motion Canvas</td>
+<td align="left">动画表现力强，适合做技术内容样片</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left">Revideo</td>
+<td align="left">如果有服务端批量渲染需求，值得单独验证</td>
+</tr>
+<tr>
+<td align="center">P1</td>
+<td align="left">Hyperframes</td>
+<td align="left">AI/Agent 方向非常贴题，但需要实测成熟度</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left">Rive</td>
+<td align="left">动效资产优秀，但更偏设计侧，不是完整视频框架</td>
+</tr>
+<tr>
+<td align="center">P2</td>
+<td align="left">Lottie/LottieFiles</td>
+<td align="left">轻量动效与模板素材非常实用，适合作为组合件</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="选型判断什么时候该用程序化视频生成">选型判断：什么时候该用程序化视频生成</h2>
+<p>适合：</p>
+<ul>
+<li>同一类视频需要反复生成，只是数据、文案、颜色、图表、图片不同；</li>
+<li>需要把视频生成接入产品、后台、运营系统或 CI 流程；</li>
+<li>需要可复现、可版本管理、可代码审查的视频模板；</li>
+<li>视频内容以图表、文字、UI、技术动画、产品演示、动态海报为主；</li>
+<li>希望让 AI Agent 自动生成或修改视频代码。</li>
+</ul>
+<p>不适合：</p>
+<ul>
+<li>主要任务是剪已有 vlog、访谈、影视素材；</li>
+<li>需要大量真人情绪、复杂镜头语言、现场素材筛选；</li>
+<li>用户完全不想接触代码或模板结构；</li>
+<li>只想快速做一次性的消费级短视频。</li>
+</ul>
+<hr>
+<h2 id="与本仓库文档体系的关系">与本仓库文档体系的关系</h2>
+<ul>
+<li>本文件位于 <strong><code>awesome-ai-video-editing/相关性资源集/</code></strong>，作为「程序化视频生成」独立分类，与 <strong><code>AI剪辑提效_全网高相关性项目清单.md</code></strong> 并列。</li>
+<li>原清单侧重「已有素材如何被 AI 更快剪、修、拼、增强」。</li>
+<li>本清单侧重「如何用代码、数据和模板从零生成视频」。</li>
+<li>两者共同覆盖「视频生产提效」的大图景，但面向的用户、工具链与评估标准不同。</li>
+</ul>
+<hr>
+<p><em>整理说明：基于公开网络信息、官方页面、GitHub 仓库元数据与本地对比文档汇编；链接、价格、许可证与产品形态可能随时间变更，请以各项目官方页面为准。</em>
+<em>GitHub Star 数参考时间：2026 年 6 月 1 日。</em>
+<em>最后更新：2026 年 6 月 1 日</em></p>
+
+        <footer>
+          <p>本页文字来自仓库 Markdown，由发布流程原样转成网页。<a href="https://github.com/11010tianyi/awesome-ai-video-editing">awesome-ai-video-editing</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
