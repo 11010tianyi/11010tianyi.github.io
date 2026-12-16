@@ -18,9 +18,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="bg-grid"></div>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
+    <canvas id="sky" aria-hidden="true"></canvas>
 
     <nav>
         <div class="nav-container">
@@ -37,6 +35,10 @@
     <main>
         <header class="page-header">
             <div class="wrap">
+                <div class="hud" aria-hidden="true">
+                    <span id="local-clock">-- 上海</span>
+                    <span id="scale-readout">10²⁶ m · 可观测宇宙</span>
+                </div>
                 <p class="kicker">Projects</p>
                 <h1>公开项目<span>按现在能打开的作品来排，不再保留失效链接</span></h1>
                 <p class="lede">简介来自各仓库的 GitHub 描述或 README。有可访问页面或演示时，标题链到那个地址，否则链到仓库。</p>
@@ -67,8 +69,16 @@
                                 <a class="btn btn-secondary" href="https://github.com/11010tianyi/cosmic-journey">GitHub 仓库</a>
                             </div>
                         </div>
-                        <div class="orbit" aria-hidden="true">
-                            <div class="ring"><span><i></i></span></div>
+                        <div class="scale-rail" aria-hidden="true">
+                            <div class="scale-track"><i class="scale-marker"></i></div>
+                            <ol>
+                                <li>10²⁶ 可观测宇宙</li>
+                                <li>10²¹ 银河系</li>
+                                <li>10¹¹ 日地距离</li>
+                                <li>10⁷ 地球</li>
+                                <li>10³ 城市</li>
+                                <li>10⁰ 你在这里</li>
+                            </ol>
                         </div>
                     </article>
                 </div>
@@ -236,22 +246,6 @@
         </div>
     </footer>
 
-    <script>
-        var buttons = document.querySelectorAll('.filter-btn');
-        var groups = document.querySelectorAll('[data-group]');
-        buttons.forEach(function (button) {
-            button.addEventListener('click', function () {
-                var filter = button.getAttribute('data-filter');
-                buttons.forEach(function (item) {
-                    var selected = item === button;
-                    item.classList.toggle('active', selected);
-                    item.setAttribute('aria-pressed', selected ? 'true' : 'false');
-                });
-                groups.forEach(function (group) {
-                    group.hidden = filter !== 'all' && group.getAttribute('data-group') !== filter;
-                });
-            });
-        });
-    </script>
+    <script src="site.js"></script>
 </body>
 </html>
